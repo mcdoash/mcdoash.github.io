@@ -813,20 +813,6 @@ footer #footer-icons .icon {
   #name h1 {
     font-size: 8vw;
   }
-  /*Volunteer section*/
-  #dot-holder {
-    bottom: 550px;
-    left: 50%;
-  }
-  .prev, .next {
-    top: 20%;
-  }
-  .vol-text, .site-text {
-    padding: 12%;
-  }
-  .vol-img, .site-img {
-    min-height: 500px;
-  }
   /*Experience section*/
   .bar {
     margin: 1% 0 5%;
