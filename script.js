@@ -52,7 +52,7 @@ $.fn.isInViewport = function() {
 
 /*Featured site*/
 $(".site").click(function(){
-  $(".featured").html($(this).html());
+  $(".featured #site-content").html($(this).html());
   $(".site.selected").removeClass("selected");
   $(this).addClass("selected");
 });
