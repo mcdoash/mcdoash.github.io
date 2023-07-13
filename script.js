@@ -1,36 +1,21 @@
 /*Anchor scrolling*/
-$("a").on("click", function(event){
+$("a").on("click", function(e){
     if(this.hash !== ""){
-        event.preventDefault();
-        var hash = this.hash;
+        e.preventDefault();
         
         $("html, body").animate({
-            scrollTop: $(hash).offset().top - $("#top-nav").outerHeight()
+            scrollTop: $(this.hash).offset().top - $("#top-nav").outerHeight()
         }, 1500);
     }
 });
 
 
 /*Side nav*/
-function openNav(){
-    var smWidth = window.matchMedia("(max-width: 600px)");
-    if(smWidth.matches){
-        document.getElementById("side-nav").style.width = "100vw";
-        document.getElementById("container").style.marginLeft = "100vw";
-    }
-    else{
-        document.getElementById("side-nav").style.width = "250px";
-        document.getElementById("container").style.marginLeft = "250px";
-    } 
-    document.getElementById("openbtn").classList.add("change");
-    document.getElementById("openbtn").onclick = closeNav;
-}
-function closeNav() {
-    document.getElementById("side-nav").style.width = "0";
-    document.getElementById("container").style.marginLeft = "0";
-    document.getElementById("openbtn").classList.remove("change");
-    document.getElementById("openbtn").onclick = openNav;
-}
+$("#openbtn, #side-nav a").on("click", () => {
+    $("#container").toggleClass("open-nav");
+    $("#side-nav").toggleClass("open");
+    $("#openbtn").toggleClass("change");
+});
 
 
 /*Element fade when in view, top nav section text*/
@@ -68,9 +53,10 @@ $.fn.isInViewport = function() {
 /*Featured site*/
 $(".site").click(function(){
     $(".featured").html($(this).html());
-    $(".site").css("background-color", "transparent");
-    $(this).css("background-color", "#e6f9ff");
+    $(".site.selected").removeClass("selected");
+    $(this).addClass("selected");
 });
+$(".site:first-child").trigger("click");
 
 
 /*Art modal*/

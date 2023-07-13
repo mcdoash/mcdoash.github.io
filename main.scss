@@ -8,12 +8,20 @@ $text-colour: #02537d;
 }
 html {
     font-size: 20px;
-    font-family: "Source Serif Pro";
+    font-family: "Source Serif 4", serif;
     overflow-x: hidden;
 }
 div#container {
     width: 100%;
     transition: margin-left .5s;
+
+    &.open-nav {
+        margin-left: 250px;
+
+        @media only screen and (max-width: 600px) {
+            margin-left: 100vw;
+        }
+    }
 }
 
 h1 {
@@ -44,7 +52,7 @@ h3 {
     color: $text-colour;
 }
 p {
-    font-family: "Source Serif Pro";
+    font-family: "Source Serif 4", serif;
     font-size: 1rem;
     line-height: 1.5;
     color: $text-colour;
@@ -79,7 +87,7 @@ a {
 }
 
 /*Flex*/
-.flex {
+@mixin flex {
     display: -webkit-box;
     display: -ms-flexbox;
     display: -webkit-flex;
@@ -267,6 +275,14 @@ $nav-height: 60px;
     background-color: #01334b;
     transition: 0.5s;
 
+    &.open {
+        width: 250px;
+
+        @media only screen and (max-width: 600px) {
+            width: 100vw; 
+        }
+    }
+
     a {
         padding: 3% 4% 3% 10%;
         display: block;
@@ -377,6 +393,7 @@ header {
 section#about {
     padding: 5%;
     overflow: hidden;
+    @include flex;
     background: linear-gradient(to bottom, #fff, #fff, #ccf2ff);
     border-bottom: 2px solid #99e6ff;
 }
@@ -418,57 +435,62 @@ section#about {
 
 
 section#programming {
-    padding: 5% 5% 0 5%;
+    padding: 5% 4% 3%;
     overflow: hidden;
     position: relative;
+    @include flex;
+    justify-content: space-between;
     background: linear-gradient(to bottom, #fff, #fff, #e6fff9);
     border-bottom: 2px solid #99ffe6;
 }
-#progress-bars {
-    width: 35%;
-    margin-bottom: 5%;
-    float: left;
+#exp-boxes {
+    width: 50%;
 
+    .exp-box {
+        width: 100%;
+        padding: 2%;
+        margin-bottom: 5%;
+        @include box;
+    
+        h3 { margin: 2% 0; }
+        ul { margin-bottom: 2%; }
+    }
+}
+#languages {
+    width: 47%;
+    
     h3 {
         font-size: 2rem;
-        text-align: left;
+        //text-align: left;
         color: #0099cc;
         font-family: "Exo";
-        text-shadow: 2px 2px #006080;
+        text-shadow: 1px 1px #006080;
     }
-    span {
-        font-size: 1.25rem;
-        color: #0099cc;
-      }
-}
-.bar {
-    width: 100%;
-    height: 20px;
-    margin: 1% 0 9%;
-    position: relative;
-    border-radius: 20px;
-    box-shadow: 5px 5px 10px rgba(0, 77, 102, 0.5);
-    background-color: hsl(199, 100%, 95%);
+    ul { 
+        margin: 1.5rem 0 2rem; 
 
-    &:hover .progress {
-        opacity: 0.5;
-    }
-}
-.progress {
-    height: 100%;
-    margin: 2% 0;
-    border-radius: 20px 0 0 20px;
-    background: linear-gradient(to right, #80ffdf, #66d9ff);
-    transition: opacity 0.5s ease;
-}
-.exp-box {
-    width: 100%;
-    padding: 2%;
-    margin-bottom: 5%;
-    @include box;
+        li {
+            width: fit-content;
+            margin: 0.25rem 0.75rem;
+            list-style-type: none;
+            font-size: 1.25rem;
+            color: #0099cc;
 
-    ul {
-        margin-bottom: 2%;
+            &.top { 
+                padding: 0.25rem 0.75rem;
+                background-color: #e6f9ff;
+                transition: background-color 0.5s ease;
+                &:not(:first-child) {
+                    margin-top: 0.5rem;
+                }
+            }
+            span { 
+                margin-left: 0.5rem;
+                font-size: 1.1rem;
+                font-weight: 300;
+                color: #00bfff;
+            }
+        }
     }
 }
 
@@ -487,7 +509,6 @@ section#websites {
     width: 45%;
     height: 100%;
     margin-right: 2%;
-    float: right;
 
     .site {
         margin-bottom: 3%;
@@ -495,6 +516,10 @@ section#websites {
         cursor: pointer;
         transition: background-color 0.5s ease;
 
+        &.selected {
+            background-color: #e6f9ff;
+            .tag { background-color: #fafeff; }
+        }
         &:hover {
             background-color: #e6f9ff;
             
@@ -510,19 +535,13 @@ section#websites {
         .site-tags {
             margin: 2% 0 0 20px;
         }
-        .description {
-            display: none;
-        }
         .description-short {
             margin: 3% 0 0 20px;
             display: block;
         }
-        .icon {
-            display: none;
-        }
-        img {
-            display: none;
-        }
+        .description { display: none; }
+        .icon { display: none;  }
+        img { display: none; }
     }
     .tag {
         margin: 1% 1% 2% 0;
@@ -555,7 +574,7 @@ section#websites {
 .site.featured {
     width: 48%;
     padding: 3%;
-    float: left;
+    float: right;
     position: -webkit-sticky;
     position: sticky;
     top: calc(#{$nav-height} + 6vh);
@@ -595,6 +614,8 @@ section#art {
     padding: 5% 5% 3% 5%;
     position: relative;
     background: linear-gradient(#fff, #ccfff2, #ccf2ff);
+
+    #art-boxes { @include flex; }
 }
 .art {
     width: 29vw;
