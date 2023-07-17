@@ -19,6 +19,11 @@ $text-colour: #02537d;
     box-shadow: 5px 5px 15px rgba(0, 115, 153, 0.25);
   }
 }
+@mixin box-green {
+  @include box;
+  border: 2px solid #99ffe6;
+  background: linear-gradient(to bottom right, #e5fff9, #fff);
+}
 @mixin hide-scrollbar {
   &::-webkit-scrollbar {
     display: none;
@@ -37,6 +42,8 @@ html {
   font-size: 20px;
   font-family: "Source Serif 4", serif;
   overflow-x: hidden;
+  cursor: url(images/cursors/default.png) 2 2,
+  default;
   @include hide-scrollbar;
 }
 div#container {
@@ -92,11 +99,52 @@ p {
   }
 }
 a {
+  cursor: url(images/cursors/pointer.png) 2 2, pointer;
   text-decoration: none;
   color: $text-colour;
   transition: opacity 0.5s ease;
   
   &:hover { opacity: .6; }
+}
+.tooltip {
+  cursor: url(images/cursors/help.png) 2 2, help;
+  display: inline-block;
+  position: relative;
+
+  .tip-title { 
+    color: #0099cc;
+    text-decoration: dotted underline #00ace6 2.5px;
+   }
+  .tip-text {
+    width: 10rem;
+    margin-left: -5rem;
+    padding: 0.5rem 0.75rem;
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+    bottom: 120%;
+    left: 50%;
+    z-index: 97;
+    font-size: 0.95rem;
+    @include box-green;
+    box-shadow: 5px 5px 15px rgba(0, 115, 153, 0.25);
+    transition: all 0.5s ease;
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      margin-left: -10px;
+      border-width: 10px;
+      border-style: solid;
+      border-color: #99ffe6 transparent transparent transparent;
+    }
+  }
+  &:hover .tip-text {
+    visibility: visible;
+    opacity: 1;
+  }
 }
 
 .parallax {
@@ -225,7 +273,7 @@ $nav-height: 60px;
   margin: 0.5% 0 0 2%;
   float: left;
   z-index: 100;
-  cursor: pointer;
+  cursor: url(images/cursors/pointer.png) 2 2, pointer;
   transition: 0.6s;
 
   &:hover div {
@@ -381,7 +429,7 @@ header {
   top: 55%;
   left: 48%;
   z-index: 3;
-  cursor: pointer;
+  cursor: url(images/cursors/pointer.png) 2 2, pointer;
   font-size: 3rem;
   text-align: center;
   color: #fff;
@@ -413,6 +461,15 @@ section#about {
   ul {
     margin-left: 25px;
     li { text-indent: 0; }
+  }
+
+  #keyboard .tip-text {
+    width: 500px;
+    margin-left: -200px;
+    text-align: center;
+    font-weight: 500;
+
+    img { margin-top: 2%; }
   }
 }
 #info {
@@ -519,7 +576,7 @@ section#websites {
   .site {
     margin-bottom: 3%;
     padding: 3% 3% 2%;
-    cursor: pointer;
+    cursor: url(images/cursors/pointer.png) 2 2, pointer;
     transition: background-color 0.5s ease;
 
     &.selected {
@@ -628,7 +685,7 @@ section#art {
   margin: .5% auto;
   overflow: hidden;
   position: relative;
-  cursor: pointer;
+  cursor: url(images/cursors/pointer.png) 2 2, pointer;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -676,7 +733,7 @@ section#art {
     position: absolute;
     top: 2%;
     right: 2%;
-    cursor: pointer;
+    cursor: url(images/cursors/pointer.png) 2 2, pointer;
     font-size: 75px;
     color: #99e6ff;
     transition: color 0.5s;
