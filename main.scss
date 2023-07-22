@@ -501,6 +501,7 @@ section#programming {
   overflow: hidden;
   position: relative;
   @include flex;
+  flex-direction: row-reverse;
   justify-content: space-between;
   background: linear-gradient(to bottom, #fff, #fff, #e6fff9);
   border-bottom: 2px solid #99ffe6;
@@ -510,12 +511,26 @@ section#programming {
 
   .exp-box {
     width: 100%;
-    padding: 2%;
+    padding: 2% 2% 4%;
     margin-bottom: 5%;
     @include box;
 
-    h3 { margin: 2% 0; }
-    ul { margin-bottom: 2%; }
+    h3 { 
+      width: 100%;
+      margin: 2% 0; 
+    }
+
+    &#tools-exp {
+      @include flex;
+      ul { 
+        margin-bottom: 3%;
+        flex-basis: 50%; 
+      }
+      ul:last-of-type { 
+        margin: 0;
+        flex-basis: 100%; 
+      }
+    }
   }
 }
 #languages {
@@ -533,6 +548,7 @@ section#programming {
     li {
       width: fit-content;
       margin: 0.25rem 0.75rem;
+      padding: 0 0.75rem;
       list-style-type: none;
       font-size: 1.25rem;
       color: #0099cc;
@@ -804,6 +820,8 @@ footer {
   }
 }
 @media only screen and (max-width: 800px) { 
+ #nav-icons { display: none; }
+  
   footer {
     p { order: 2; }
     #footer-icons { 
@@ -835,7 +853,6 @@ footer {
   .drop-content { margin: 0; } 
   #nav-name { display: none; }
   #top-nav #current h1 { font-size: 1.75rem; }
- #nav-icons { display: none; }
 
   /*Art section*/
   .art {
