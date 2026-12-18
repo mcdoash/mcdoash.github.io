@@ -1,0 +1,364 @@
+<!DOCTYPE HTML>
+<html lang="en" class="custom-cursor">
+    <head>
+        <!--Tab title and icon-->
+        <title>Ash McDonald</title>
+        <link rel="shortcut icon" href="images/logo.png">
+
+        <!--Meta data-->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <meta name="description" content="Ash McDonald's portfolio website.">
+        <meta name="keywords" content="Ashley McDonald">
+        <meta name="author" content="Ash McDonald">
+
+        <!--Stylesheet, fontawesome-->
+        <link rel="stylesheet" href="main.min.css">
+        <link href="./fontawesome/css/fontawesome.min.css" rel="stylesheet" />
+        <link href="./fontawesome/css/brands.css" rel="stylesheet" />
+        <link href="./fontawesome/css/solid.css" rel="stylesheet" />
+    </head>
+
+    <body>
+        <!--Side navigation-->
+        <nav id="side-nav">
+            <a href="#about">About</a>
+            <a href="#programming">Experience</a>
+            <a href="#websites">Projects</a>
+            <a href="#art">Art</a>
+
+            <div id="settings">
+                <span id="settings-title">Settings</span>
+                <div class="setting">
+                    <p>Custom cursors: </p>
+                    <label class="switch">
+                        <input id="custom-cursors" type="checkbox" checked>
+                        <span class="toggle"></span>
+                    </label>
+                </div>
+            </div>
+        </nav>
+
+
+        <!--Main content-->
+        <div id="container">
+            <header>
+                <div id="name">
+                    <h2>Hi, I'm</h2>
+                    <h1 class="fade-in-view">&horbar;Ash McDonald&horbar;</h1>
+                    <h3>Student | Full Stack Developer | Artist</h3>
+                </div>
+                <div id="mountains">
+                    <div id="mountain-fade"></div>
+                </div>
+                <div id="stars1" class="stars"></div>
+                <div id="stars2" class="stars"></div>
+                <div id="stars3" class="stars"></div>
+                <div id="stars4" class="stars"></div>
+
+                <a id="more" href="#about" class="fa fa-chevron-down" aria-hidden="true"></a>
+            </header>
+
+
+            <!--Top navigation-->
+            <nav id="top-nav">
+                <div id="openbtn">
+                    <div id="bar1"></div>
+                    <div id="bar2"></div>
+                    <div id="bar3"></div>
+                </div>
+                <h1 id="nav-name">Ash McDonald</h1>
+                <div id="current"><h1>&nbsp;</h1></div>
+                <div id="nav-icons">
+                    <a href="mailto:ash.mcdonald@carleton.ca"><i class="icon fas fa-envelope"></i></a>
+                    <a href="https://github.com/mcdoash" target="_blank"><i class="icon fab fa-github-square"></i></a>
+                    <!--<a href="https://www.linkedin.com/in/ashley-ann-mcdonald/" target="_blank"><i class="icon fab fa-linkedin"></i></a>-->
+                </div>
+            </nav>
+
+
+            <!--About section-->
+            <section id="about" link-title="About">
+                <div id="profile" class="col2">
+                    <h2>Welcome!</h2>
+                    <br/>
+                    <p>I'm Ash McDonald, a passionate full stack developer and recent graduate from Carleton University. My current interests lie in educational games for higher education &mdash; especially in the fields of math and computer science.</p>
+                    <br/>
+                    <!--<p>I'm a <span id="keyboard" class="tooltip"><span class="tip-title">keyboard enthusiast</span><span class="tip-text">Recently built a split ergonomic Corne keyboard.<img  src="images/keyboard.svg" width="400px"></span></span>, something something things I like.</p>
+                    <br/>-->
+                    <p style="text-indent: 0;margin-bottom: 10px;"><b>This website is still under development.</b></p>
+                    <div id="website-lists">
+                        <div>
+                            <p class="sub-title">New features:</p>
+                            <ul>
+                                <li><p>Reduced motion support</p></li>
+                                <li><p>Disable custom cursors<br/>(in sidebar)</p></li>
+                                <li><p>Updated projects</p></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="sub-title">Coming soon:</p>
+                            <ul>
+                                <li><p>Dark mode</p></li>
+                                <li><p>New header image</p></li>
+                                <li><p>Updated art section</p></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="info" class="col2">
+                    <div class="item">
+                        <i class="icon fas fa-map-marker-alt"></i>
+                        <div class="text-col">
+                            <h3>Ottawa, Canada</h3>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <i class="icon fas fa-school"></i>
+                        <div class="text-col">
+                            <h3>Bachelor of Computer Science</h3>
+                            <p>Honours with high distinction.</p>
+                            <p>Minor in mathematics.</p>
+                            <p><i>Carleton University.</i></p>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <i class="icon fas fa-code"></i>
+                        <div class="text-col">
+                            <h3>Developer</h3>
+                            <p>Currently working on a 3D-modeling app in Unity.</p>
+                            <a href="#websites"><b>See my work</b></a>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <i class="icon fas fa-pencil-alt"></i>
+                        <div class="text-col">
+                            <h3>Artist</h3>
+                            <p>Plein air painting and digital art.</p>
+                            <a href="#art"><b>See my work</b></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!--Programming section
+            what if icons instead-->
+            <section id="programming" link-title="Experience">
+                <div id="languages" class="col2">
+                    <h3>Languages and Frameworks</h3>
+                    <ul class="fade-in-view">
+                        <li class="top">HTML & CSS <span>Pug, EJS, Sass</span></li>
+                        <li class="top">JavaScript &amp; TypeScript<span><br/>Node.js, Express, jQuery, React, Next.js</span></li>
+                        <li>Ruby <span>Ruby on Rails</span></li>
+                        <li>PHP</li>
+                    </ul>
+
+                    <ul class="fade-in-view">
+                        <li class="top">C++<span>QT Creator, OpenGL</span></li>
+                        <li>C#<span>Unity</span></li>
+                        <li>Java</li>
+                        <li>Python</li>
+                        <li>Haskell, Prolog</li>
+                    </ul>
+
+                    <ul class="fade-in-view">
+                        <li class="top">SQL <span>PL/SQL, JDBC</li>
+                        <li>MongoDB <span>Mongoose</li></li>
+                    </ul>
+                </div>
+
+                <div id="exp-boxes" class="col2">
+                    <div class="exp-box fade-in-view">
+                        <h3>University Courses</h3>
+                        <ul>
+                            <li><p>Object-Oriented Software Engineering</p></li>
+                            <li><p>Abstract Data Types and Discrete Structures</p></li>
+                            <li><p>Design and Analysis of Algorithms</p></li>
+                            <li><p>Database Management Systems</p></li>
+                            <li><p>Transaction Processing Systems</p></li>
+                            <li><p>Operating Systems</p></li>
+                            <li><p>Human Computer Interaction</p></li>
+                            <li><p>Computer Graphics & Geometry Processing</p></li>
+                        </ul>
+                    </div>
+
+                    <div id="tools-exp" class="exp-box fade-in-view">
+                        <h3>Other Experience</h3>
+                        <ul>
+                            <li><p>Agile software development</p></li>
+                            <li><p>RESTful API design</p></li>
+                        </ul>
+                        <ul>
+                            <li><p>Git &amp; GitHub</p></li>
+                            <li><p>Linux</p></li>
+                            <li><p>Bash</p></li>
+                        </ul>
+                        <ul>
+                            <li><p>Low-fi prototyping</p></li>
+                            <li><p>UI and UX design</p></li>
+                            <li><p>Figma, Balsamiq</p></li>
+                        </ul>
+                        <ul>
+                            <li><p>UML diagrams</p></li>
+                            <li><p>Use cases</p></li>
+                            <li><p>LaTeX &amp; Markdown</p></li>
+                        </ul>
+                        </ul>
+                        <ul>
+                            <li><p>Team programming & problem solving</p></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+
+            <!--Website section-->
+            <section id="websites" link-title="Projects">
+                <div class="site featured">
+                    <div id="site-content"></div>
+                </div>
+
+                <div id="site-container">
+                    <div class="site selected fade-in-view">
+                        <h3>Cantos of Cantrips<a href="https://jacobradauni.itch.io/cantos-of-cantrips-prototype" target="_blank"><i class="icon fa-solid fa-arrow-up-right-from-square"></i></a></h3>
+                        <p class="description-short">An educational rhythm game teaching piano sight-reading skills.</p>
+                        <p class="description"><i>Cantos of Cantrips</i> is an educational rhythm game where you must play sheet music correctly to cast spells and defeat enemies. A group project for a course on <b class="light">Games for Social Good</b>, my main contributions were art assets and the feedback system.</p>
+                        <div class="site-tags">
+                            <div class="tag">Godot</div>
+                            <div class="tag">Art</div>
+                        </div>
+                        <img src="images/projects/cantos-of-cantrips.png">
+                    </div>
+
+                    <div class="site fade-in-view">
+                        <h3>Bookstore App<a href="https://github.com/mcdoash/bookstore-app" target="_blank"><i class="icon fab fa-github"></i></a></h3>
+                        <p class="description-short">Model of online book store with administration tools.</p>
+                        <p class="description">The cumulative project for my <b class="light">Database Management</b> course, this web app models all the basic features of an online book store. Includes a full set of SQL triggers as well as functions for easy report generation.</p>
+                        <div class="site-tags">
+                            <div class="tag">SQL</div>
+                            <div class="tag">Express</div>
+                            <div class="tag">Pug</div>
+                        </div>
+                        <img src="images/projects/book-store.png">
+                    </div>
+
+                    <div class="site fade-in-view">
+                        <h3>Twine Battle System<a href="https://github.com/mcdoash/ twine-battle-system" target="_blank"><i class="icon fab fa-github"></i></a><a href="https://mcdoash.github.io/ twine-battle-system/" target="_blank"><i class="icon fa-solid fa-arrow-up-right-from-square"></i></a></h3>
+                        <p class="description-short">Turn-based RPG battle system for Twine games.</p>
+                        <p class="description">Prototype turn-based RPG battle system for Twine 2 using the Snowman (3.0.0) story format.</p>
+                        <div class="site-tags">
+                            <div class="tag">Javascript</div>
+                            <div class="tag">EJS</div>
+                            <div class="tag">Twee</div>
+                        </div>
+                        <img src="images/projects/twine-battle.png">
+                    </div>
+
+                    <div class="site">
+                        <h3>Cellular Automata Generator<a href="https://github.com/mcdoash/cellular-automata" target="_blank"><i class="icon fab fa-github"></i></a><a href="https://mcdoash.github.io/cellular-automata/" target="_blank"><i class="icon fa-solid fa-arrow-up-right-from-square"></i></a></h3>
+                        <p class="description-short">Create elementary cellular automata by rule number.</p>
+                        <p class="description">Draws an elementary cellular automata on a canvas (which can be saved as an image). User can specify rule number, random or standard starting conditions, and the boundary condition.</p>
+                        <div class="site-tags">
+                            <div class="tag">JavaScript</div>
+                            <div class="tag">Sass</div>
+                        </div>
+                        <img src="images/projects/cellular-automata.png">
+                    </div>
+
+                    <div class="site fade-in-view">
+                        <h3>Real-Time Shadows</h3>
+                        <p class="description">Implements shadow mapping in GSL to create real-time shadows. Overcomes common shadow mapping issues such as shadow acne, peter panning, and aliasing.</p>
+                        <p class="description-short">Shadow mapping in GSL.</p>
+                        <div class="site-tags">
+                            <div class="tag">GSL</div>
+                            <div class="tag">C++</div>
+                        </div>
+                        <img src="images/projects/palm-tree.png">
+                    </div>
+
+                    <div class="site fade-in-view">
+                        <h3>Thermometer & Smart Fan</h3>
+                        <p class="description">Displays the current date, time, temperature data, and humidity. Controls a fan based on current temperature, motion detection, and button input. Display and fan power set on/off based on button input and motion detection.</p>
+                        <p class="description-short">Smart desk fan with temperature and time display.</p>
+                        <div class="site-tags">
+                            <div class="tag">Arduino</div>
+                            <div class="tag">C++</div>
+                        </div>
+                        <img src="images/projects/thermometer.png">
+                    </div>
+
+                    <h3 id="view-more"><a href="https://github.com/mcdoash" target="_blank">View more on <i class="icon fab fa-github"></i></a></h3>
+                </div>
+                <div style="clear: both;"></div>
+            </section>
+
+
+            <!--Art section-->
+            <section id="art" link-title="Art">
+                <div id="art-boxes">
+                    <div class="art">
+                        <img class="image" src="images/art/rose.jpg" style="width: 125%; margin: -20% 0 0 -20%;" alt="A digital painting of a yellow rose with three leaves on a dark green background.">
+                        <h3 class="title">Rose Study</h3>
+                    </div>
+                    <div class="art">
+                        <img class="image" src="images/art/mayuri.png" style="width: 100%;" alt="A black and white digital painting of a woman in a white blouse.">
+                        <h3 class="title">Mayuri</h3>
+                    </div>
+                    <div class="art">
+                        <img class="image" src="images/art/flowers.jpg" style="width: 150%; margin: -5% 0 0 -10%" alt="An oil pastel painting of bright pink and yellow flowers with a dark green background.">
+                        <h3 class="title">Along the Way</h3>
+                    </div>
+                    <div class="art">
+                        <img class="image" src="images/art/waterside.png" style="width: 100%; margin: -20% 0 0 0;" alt="A digital painting fo rocks by a body of water with trees in the background. A man is sitting with his back turned on one of the rocks.">
+                        <h3 class="title">A Moment</h3>
+                    </div>
+                    <div class="art">
+                        <img class="image" src="images/art/boat.jpg" style="width: 100%;" alt="A digital painting of a sail boat floating on water with bright colours reflected onto it from the setting sun.">
+                        <h3 class="title">Setting Sail</h3>
+                    </div>
+                    <div class="art">
+                        <img class="image" src="images/art/falls.png" style="width: 150%; margin: 0 0 0 -20%" alt="A digital painting of turbulent water bordered by trees. There are several building peaking out of the trees in the background.">
+                        <h3 class="title">By the Falls</h3>
+                    </div>
+
+                    <div class="art">
+                        <img class="image" src="images/art/hoodie.png" style="width: 175%; margin:-5% 0 0 -30%;" alt="A gouache painting of a male hooded merganser with it's crest up. The background is a sunset gradient.">
+                        <h3 class="title">Hoodie</h3>
+                    </div>
+                    <div class="art">
+                        <img class="image" src="images/art/club.PNG" style="width: 130%; margin:0 0 0 -15%;" alt="A digital painting of a building across a body of water bordered by trees.">
+                        <h3 class="title">By the River</h3>
+                    </div>
+                    <div class="art">
+                        <img class="image" src="images/art/bg-galaxy.jpg" style="width: 150%;" alt="A watercolour painting of a galaxy with a dark blue background and stars throughout. The galaxy is bright blue and green.">
+                        <h3 class="title">Galaxy of Wonder</h3>
+                    </div>
+                </div>
+
+                <div id="modal">
+                    <span id="close">&times;</span>
+                    <img id="modal-img">
+                    <h3 id="caption"></h3>
+                </div>
+            </section>
+
+            <footer>
+                <!--<p id="resume"><a href="" download><i class="fas fa-download"></i> Download my Resume</a></p>-->
+                <p>&copy; <span id="date"></span> Ash McDonald</p>
+                <div id="footer-icons">
+                    <a href="mailto:ash.mcdonald@carleton.ca"><i class="icon fas fa-envelope"></i></a>
+                    <a href="https://github.com/mcdoash" target="_blank"><i class="icon fab fa-github-square"></i></a>
+                    <!--<a href="https://www.linkedin.com/in/ashley-ann-mcdonald/" target="_blank"><i class="icon fab fa-linkedin"></i></a>-->
+                </div>
+                <p><a href="#container"><i class="fa-solid fa-circle-arrow-up"></i> Back to Top</a></p>
+            </footer>
+
+
+            <!--Javascript-->
+            <script src = "scripts/jquery-4.1.0.min.js" ></script>
+            <script src="scripts/script.js"></script>
+        </div>
+    </body>
+</html>
