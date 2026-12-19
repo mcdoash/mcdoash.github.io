@@ -47,66 +47,66 @@ $icon-size: 50px;
 
 /*Animations*/
 @keyframes spin {
-  0% {transform: rotate(0deg);}
-  100% {transform: rotate(360deg);}
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
 }
 @-webkit-keyframes spin {
-  0% {transform: rotate(0deg);}
-  100% {transform: rotate(360deg);}
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
 }
 @keyframes fade {
-  from {opacity: 0.6;}
-  to {opacity: 1;}
+  from { opacity: 0.6; }
+  to   { opacity: 1; }
 }
 @-webkit-keyframes fade {
-  from {opacity: 0.6;}
-  to {opacity: 1;}
+  from { opacity: 0.6; }
+  to   { opacity: 1; }
 }
 @keyframes fadeIn {
-  0% {opacity: 0;}
-  100% {opacity: 1;}
+  0%   { opacity: 0; }
+  100% { opacity: 1; }
 }
 @-webkit-keyframes fadeIn {
-  0% {opacity: 0;}
-  100% {opacity: 1;}
+  0%   { opacity: 0; }
+  100% { opacity: 1; }
 }
 @keyframes fadeOut {
-  0% {opacity: 1;}
-  100% {opacity: 0;}
+  0%   { opacity: 1; }
+  100% { opacity: 0; }
 }
 @-webkit-keyframes fadeOut {
-  0% {opacity: 1;}
-  100% {opacity: 0;}
+  0%   { opacity: 1; }
+  100% { opacity: 0; }
 }
 @keyframes cycleColour {
-  0% {color: #ccd9ff;}
-  25% {color: $mid-blue-light;}
-  50% {color: #ccffe6;}
-  75% {color: $mid-blue-light;}
+  0%  { color: #ccd9ff; }
+  25% { color: $mid-blue-light; }
+  50% { color: #ccffe6; }
+  75% { color: $mid-blue-light; }
 }
 @-webkit-keyframes cycleColour {
-  0% {color: #ccd9ff;}
-  25% {color: $mid-blue-light;}
-  50% {color: #ccffe6;}
-  75% {color: $mid-blue-light;}
+  0%  { color: #ccd9ff; }
+  25% { color: $mid-blue-light; }
+  50% { color: #ccffe6; }
+  75% { color: $mid-blue-light; }
 }
 @keyframes twinkleDeep {
-  0% {opacity: 1;}
-  50% {opacity: 0.25;}
-  100% {opacity: 1;}
+  0%   { opacity: 1; }
+  50%  { opacity: 0.25; }
+  100% { opacity: 1; }
 }
 @-webkit-keyframes twinkleDeep {
-  0% {opacity: 1;}
-  50% {opacity: 0.25;}
-  100% {opacity: 1;}
+  0%   { opacity: 1; }
+  50%  { opacity: 0.25; }
+  100% { opacity: 1; }
 }
 @keyframes twinkleLight {
-  0% {opacity: 1;}
-  50% {opacity: 0.5;}
-  100% {opacity: 1;}
+  0%   { opacity: 1; }
+  50%  { opacity: 0.5; }
+  100% { opacity: 1; }
 }
 @-webkit-keyframes twinkleLight {
-  0% {opacity: 1;}
-  50% {opacity: 0.5;}
-  100% {opacity: 1;}
+  0%   { opacity: 1; }
+  50%  { opacity: 0.5; }
+  100% { opacity: 1; }
 }

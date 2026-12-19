@@ -456,6 +456,10 @@ header {
     -webkit-animation: 2.15s twinkleDeep ease infinite;
     animation: 2.15s twinkleDeep ease infinite;
   }
+  #more {
+    -webkit-animation: 3.5s twinkleLight ease infinite;
+    animation: 3.5s twinkleLight ease infinite;
+  }
 }
 #more {
   position: absolute;
@@ -467,8 +471,6 @@ header {
   text-align: center;
   color: #fff;
   text-shadow: 4px 4px $text-accent-light;
-  -webkit-animation: 3.5s twinkleLight ease infinite;
-  animation: 3.5s twinkleLight ease infinite;
 }
 
 
@@ -504,6 +506,7 @@ section#about {
     img { margin-top: 2%; }
   }
   #website-lists {
+    margin-top: 0.5rem;;
     display: inline-flex;
     gap: 1.5rem;
 
@@ -564,6 +567,14 @@ section#programming {
       width: 100%;
       margin: 2% 0;
     }
+    h4 {
+      margin-left: 1rem;
+      color: $text-accent-light;
+      font-weight: 600;
+    }
+    &#courses ul {
+      margin-left: 1rem;
+    }
 
     &#tools-exp {
       @include flex;
@@ -588,31 +599,27 @@ section#programming {
     font-family: Exo;
     text-shadow: 1px 1px #006080;
   }
-  ul {
-    margin-top: 0.5rem;
+  li {
+    width: fit-content;
+    margin: 0.25rem 0.75rem;
+    padding: 0 0.75rem;
+    list-style-type: none;
+    font-size: 1.25rem;
+    color: #0099cc;
 
-    li {
-      width: fit-content;
-      margin: 0.25rem 0.75rem;
-      padding: 0 0.75rem;
-      list-style-type: none;
-      font-size: 1.25rem;
-      color: #0099cc;
-
-      &.top {
-        padding: 0.25rem 0.75rem;
-        background-color: $accent-blue-light;
-        transition: background-color 0.5s ease;
-        &:not(:first-child) {
-            margin-top: 0.5rem;
-        }
+    &.top {
+      padding: 0.25rem 0.75rem;
+      background-color: $accent-blue-light;
+      transition: background-color 0.5s ease;
+      &:not(:first-child) {
+          margin-top: 0.5rem;
       }
-      span {
-        margin-left: 0.5rem;
-        font-size: 1.1rem;
-        font-weight: 300;
-        color: #00bfff;
-      }
+    }
+    span {
+      margin-left: 0.5rem;
+      font-size: 1.1rem;
+      font-weight: 300;
+      color: #00bfff;
     }
   }
 }
@@ -847,6 +854,16 @@ footer {
     .icon { font-size: 35px; }
   }
 
+  .tooltip .tip-text {
+    bottom: unset;
+    top: 120%;
+    &::after {
+      display: none;
+      top: unset;
+      bottom: 100%;
+    }
+  }
+
   /* Experience section */
   .bar { margin: 1% 0 5%; }
 
@@ -900,6 +917,12 @@ footer {
   .drop-content { margin: 0; }
   #nav-name { display: none; }
   #top-nav #current h1 { font-size: 1.75rem; }
+
+  #profile #keyboard .tip-text {
+    width: 100vw;
+    margin-left: -35vw;
+    img { width: 90vw; }
+  }
 
   #website-lists { flex-wrap: wrap; }
   #exp-boxes .exp-box#tools-exp ul { flex-basis: 100%; }

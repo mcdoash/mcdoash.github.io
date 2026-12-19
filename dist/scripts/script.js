@@ -8,17 +8,17 @@ reducedCheck.addEventListener('change', (e) =>
 
 /* Anchor scrolling */
 $('a').on('click', function (e) {
-  if (hasReducedMotion) return;
-  e.preventDefault();
-  scrollTo(this.hash, 1500);
+  if (this.hash !== '') {
+    if (hasReducedMotion) return;
+    e.preventDefault();
+    scrollTo(this.hash, 1500);
+  }
 });
 
 function scrollTo(hash, length) {
-  if (hash !== '') {
-    $('html, body').animate({
-      scrollTop: $(hash).offset().top - $('#top-nav').outerHeight()
-    }, length);
-  }
+  $('html, body').animate({
+    scrollTop: $(hash).offset().top - $('#top-nav').outerHeight()
+  }, length);
 }
 
 /* Side nav */
