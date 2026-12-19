@@ -384,14 +384,19 @@ header {
     -webkit-animation: 5s cycleColour linear infinite;
     animation: 5s cycleColour linear infinite;
   }
-  h2 {
+  h1:first-of-type {
     font-size: 3vw;
     color: #fff;
     text-shadow: 4px 4px $text-accent-light;
+     -webkit-animation: none;
+    animation: none;
   }
-  h3 {
+  h2 {
     margin-top: 2%;
     font-size: 2vw;
+    font-family: Exo;
+    font-weight: normal;
+    letter-spacing: 2px;
     color: $accent-blue-light;
   }
 }
@@ -832,8 +837,8 @@ footer {
   }
 
   /* Header */
-  #name h2 { font-size: 5vw!important; }
   #name h1 { font-size: 8vw; }
+  #name h1:first-of-type { font-size: 5vw!important; }
 
   /* Nav */
   #top-nav {
@@ -877,8 +882,8 @@ footer {
   h2 { font-size: 1.7rem; }
 
   /* Header */
-  #name h2 { font-size: 7vw!important; }
   #name h1 { font-size: 12vw; }
+  #name h1:first-of-type { font-size: 7vw!important; }
   #more { left: 43%; }
 
   /* Nav */

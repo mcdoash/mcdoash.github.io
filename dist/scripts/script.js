@@ -52,7 +52,7 @@ $(window).on('resize scroll load', function() {
   });
   $('section').each(function() {
     if ($(this).isInViewport()) {
-      $('#current h1').text($(this).attr('link-title'));
+      $('#current h1').text($(this).attr('data-link-title'));
     }
   });
 });

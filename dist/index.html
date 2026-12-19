@@ -14,9 +14,9 @@
 
         <!--Stylesheet, fontawesome-->
         <link rel="stylesheet" href="main.min.css">
-        <link href="./fontawesome/css/fontawesome.min.css" rel="stylesheet" />
-        <link href="./fontawesome/css/brands.css" rel="stylesheet" />
-        <link href="./fontawesome/css/solid.css" rel="stylesheet" />
+        <link href="./fontawesome/css/fontawesome.min.css" rel="stylesheet">
+        <link href="./fontawesome/css/brands.css" rel="stylesheet">
+        <link href="./fontawesome/css/solid.css" rel="stylesheet">
     </head>
 
     <body>
@@ -44,9 +44,9 @@
         <div id="container">
             <header>
                 <div id="name">
-                    <h2>Hi, I'm</h2>
-                    <h1 class="fade-in-view">&horbar;Ash McDonald&horbar;</h1>
-                    <h3>Student | Full Stack Developer | Artist</h3>
+                    <h1>Hi, I'm</h1>
+                    <h1 class="fade-in-view" headingoffset="1">&horbar;Ash McDonald&horbar;</h1>
+                    <h2>Student | Full Stack Developer | Artist</h2>
                 </div>
                 <div id="mountains">
                     <div id="mountain-fade"></div>
@@ -67,8 +67,8 @@
                     <div id="bar2"></div>
                     <div id="bar3"></div>
                 </div>
-                <h1 id="nav-name">Ash McDonald</h1>
-                <div id="current"><h1>&nbsp;</h1></div>
+                <h1 id="nav-name" headingoffset="2">Ash McDonald</h1>
+                <div id="current" headingoffset="3"><h1>&nbsp;</h1></div>
                 <div id="nav-icons">
                     <a href="mailto:ash.mcdonald@carleton.ca"><i class="icon fas fa-envelope"></i></a>
                     <a href="https://github.com/mcdoash" target="_blank"><i class="icon fab fa-github-square"></i></a>
@@ -78,21 +78,21 @@
 
 
             <!--About section-->
-            <section id="about" link-title="About">
+            <section id="about" data-link-title="About">
                 <div id="profile" class="col2">
                     <h2>Welcome!</h2>
-                    <br/>
+                    <br>
                     <p>I'm Ash McDonald, a passionate full stack developer and recent graduate from Carleton University. My current interests lie in educational games for higher education &mdash; especially in the fields of math and computer science.</p>
-                    <br/>
-                    <!--<p>I'm a <span id="keyboard" class="tooltip"><span class="tip-title">keyboard enthusiast</span><span class="tip-text">Recently built a split ergonomic Corne keyboard.<img  src="images/keyboard.svg" width="400px"></span></span>, something something things I like.</p>
-                    <br/>-->
+                    <br>
+                    <p>I'm a <span id="keyboard" class="tooltip"><span class="tip-title">keyboard enthusiast</span><span class="tip-text">Recently built a split ergonomic Corne keyboard.<img  src="images/keyboard.svg" width="400" alt="A split 5-column Corne keyboard in the Graphite layout. The top row of keys is light green, the middle row light blue, and the bottom row white."></span></span>, something something things I like.</p>
+                    <br>
                     <p style="text-indent: 0;margin-bottom: 10px;"><b>This website is still under development.</b></p>
                     <div id="website-lists">
                         <div>
                             <p class="sub-title">New features:</p>
                             <ul>
                                 <li><p>Reduced motion support</p></li>
-                                <li><p>Disable custom cursors<br/>(in sidebar)</p></li>
+                                <li><p>Disable custom cursors<br>(in sidebar)</p></li>
                                 <li><p>Updated projects</p></li>
                             </ul>
                         </div>
@@ -145,12 +145,12 @@
 
             <!--Programming section
             what if icons instead-->
-            <section id="programming" link-title="Experience">
+            <section id="programming" data-link-title="Experience">
                 <div id="languages" class="col2">
                     <h3>Languages and Frameworks</h3>
                     <ul class="fade-in-view">
                         <li class="top">HTML & CSS <span>Pug, EJS, Sass</span></li>
-                        <li class="top">JavaScript &amp; TypeScript<span><br/>Node.js, Express, jQuery, React, Next.js</span></li>
+                        <li class="top">JavaScript &amp; TypeScript<span><br>Node.js, Express, jQuery, React, Next.js</span></li>
                         <li>Ruby <span>Ruby on Rails</span></li>
                         <li>PHP</li>
                     </ul>
@@ -164,13 +164,14 @@
                     </ul>
 
                     <ul class="fade-in-view">
-                        <li class="top">SQL <span>PL/SQL, JDBC</li>
-                        <li>MongoDB <span>Mongoose</li></li>
+                        <li class="top">SQL <span>PL/SQL, JDBC</span></li>
+                        <li>MongoDB <span>Mongoose</span></li>
                     </ul>
                 </div>
 
                 <div id="exp-boxes" class="col2">
                     <div class="exp-box fade-in-view">
+                        <!-- GROUP THESE!!!!! -->
                         <h3>University Courses</h3>
                         <ul>
                             <li><p>Object-Oriented Software Engineering</p></li>
@@ -205,7 +206,6 @@
                             <li><p>Use cases</p></li>
                             <li><p>LaTeX &amp; Markdown</p></li>
                         </ul>
-                        </ul>
                         <ul>
                             <li><p>Team programming & problem solving</p></li>
                         </ul>
@@ -215,7 +215,7 @@
 
 
             <!--Website section-->
-            <section id="websites" link-title="Projects">
+            <section id="websites" data-link-title="Projects">
                 <div class="site featured">
                     <div id="site-content"></div>
                 </div>
@@ -229,7 +229,7 @@
                             <div class="tag">Godot</div>
                             <div class="tag">Art</div>
                         </div>
-                        <img src="images/projects/cantos-of-cantrips.png">
+                        <img src="images/projects/cantos-of-cantrips.png" alt="A screenshot of the game showing a music staff on the top, a girl in a pink robe on the left, a purple bird on the right, and a diagram of a keyboard between them. The player has just played a half note in F4, with text next to that note on the staff showing 'perfect'.">
                     </div>
 
                     <div class="site fade-in-view">
@@ -241,11 +241,11 @@
                             <div class="tag">Express</div>
                             <div class="tag">Pug</div>
                         </div>
-                        <img src="images/projects/book-store.png">
+                        <img src="images/projects/book-store.png" alt="A screenshot of a bookstore application with a grey sidebar on the left for searching different properties; a header with links for browsing, orders, cart, and account; and the main page showing a grid of book results, each with an image, name, author, and price/add to cart button.">
                     </div>
 
                     <div class="site fade-in-view">
-                        <h3>Twine Battle System<a href="https://github.com/mcdoash/ twine-battle-system" target="_blank"><i class="icon fab fa-github"></i></a><a href="https://mcdoash.github.io/ twine-battle-system/" target="_blank"><i class="icon fa-solid fa-arrow-up-right-from-square"></i></a></h3>
+                        <h3>Twine Battle System<a href="https://github.com/mcdoash/twine-battle-system" target="_blank"><i class="icon fab fa-github"></i></a><a href="https://mcdoash.github.io/twine-battle-system/" target="_blank"><i class="icon fa-solid fa-arrow-up-right-from-square"></i></a></h3>
                         <p class="description-short">Turn-based RPG battle system for Twine games.</p>
                         <p class="description">Prototype turn-based RPG battle system for Twine 2 using the Snowman (3.0.0) story format.</p>
                         <div class="site-tags">
@@ -253,7 +253,7 @@
                             <div class="tag">EJS</div>
                             <div class="tag">Twee</div>
                         </div>
-                        <img src="images/projects/twine-battle.png">
+                        <img src="images/projects/twine-battle.png" alt="A screenshot of a battle segment. On the left are rectangles with ally information (name, HP, and SP). On the top is three slime enemies: a small slime with 15 HP, a medium slime with 25 HP, and a large slime with 40 HP. Below that is an action menu. Available selections are Attack, Ability, Item, and Defend. Ability has been selected, showing a submenu of different abilities with different SP requirements.">
                     </div>
 
                     <div class="site">
@@ -264,31 +264,32 @@
                             <div class="tag">JavaScript</div>
                             <div class="tag">Sass</div>
                         </div>
-                        <img src="images/projects/cellular-automata.png">
+                        <img src="images/projects/cellular-automata.png" alt="A screenshot of the application. There is a menu for creating an automata with options for rule, lattice width, start state, and boundary type. To the right is a brief explanation of controls. Underneath is a visual of the rule showing the result of each state. Finally, the bottom shows an example of rule 126 with many black triangles on a white background.">
                     </div>
 
                     <div class="site fade-in-view">
-                        <h3>Real-Time Shadows</h3>
+                        <h3>Real-Time Shadows<a href="https://github.com/EnbyMonkey/comp3009project" target="_blank"><i class="icon fab fa-github"></i></a></h3>
                         <p class="description">Implements shadow mapping in GSL to create real-time shadows. Overcomes common shadow mapping issues such as shadow acne, peter panning, and aliasing.</p>
                         <p class="description-short">Shadow mapping in GSL.</p>
                         <div class="site-tags">
                             <div class="tag">GSL</div>
                             <div class="tag">C++</div>
                         </div>
-                        <img src="images/projects/palm-tree.png">
+                        <img src="images/projects/palm-tree.png" alt="A three-quarters view of a green palm tree on sand with a white background. There is a shadow reflected from the palm tree on the sand. The shadow is a crisp outline of the shape.">
                     </div>
 
                     <div class="site fade-in-view">
-                        <h3>Thermometer & Smart Fan</h3>
+                        <h3>Thermometer & Smart Fan<a href="https://github.com/EnbyMonkey/comp3009project" target="_blank"><i class="icon fab fa-github"></i></a></h3>
                         <p class="description">Displays the current date, time, temperature data, and humidity. Controls a fan based on current temperature, motion detection, and button input. Display and fan power set on/off based on button input and motion detection.</p>
                         <p class="description-short">Smart desk fan with temperature and time display.</p>
                         <div class="site-tags">
                             <div class="tag">Arduino</div>
                             <div class="tag">C++</div>
                         </div>
-                        <img src="images/projects/thermometer.png">
+                        <img src="images/projects/thermometer.png" alt="The circuit diagram for the project. Several components are connected to a breadboard which is in turn connected to more components such as a fan, LCD screen, and an Arduino microcontroller.">
                     </div>
 
+                    <!-- FIX THIS!!!!! -->
                     <h3 id="view-more"><a href="https://github.com/mcdoash" target="_blank">View more on <i class="icon fab fa-github"></i></a></h3>
                 </div>
                 <div style="clear: both;"></div>
@@ -296,7 +297,7 @@
 
 
             <!--Art section-->
-            <section id="art" link-title="Art">
+            <section id="art" data-link-title="Art">
                 <div id="art-boxes">
                     <div class="art">
                         <img class="image" src="images/art/rose.jpg" style="width: 125%; margin: -20% 0 0 -20%;" alt="A digital painting of a yellow rose with three leaves on a dark green background.">
@@ -339,7 +340,7 @@
 
                 <div id="modal">
                     <span id="close">&times;</span>
-                    <img id="modal-img">
+                    <img id="modal-img" src="" alt="">
                     <h3 id="caption"></h3>
                 </div>
             </section>
