@@ -20,7 +20,10 @@ html {
 }
 div#container {
   width: 100%;
-  transition: margin-left .5s;
+  // Transition sidenav
+  @media (prefers-reduced-motion: no-preference) {
+    transition: margin-left .5s;
+  }
 
   &.open-nav {
     margin-left: 250px;
@@ -95,7 +98,9 @@ a {
   text-decoration: none;
   color: $text-colour-light;
   //color: light-dark($text-colour-light, $text-colour-dark);
-  transition: opacity 0.5s ease;
+  @media (prefers-reduced-motion: no-preference) {
+    transition: opacity 0.5s ease;
+  }
 
   &:hover { opacity: .6; }
 }
@@ -120,7 +125,9 @@ a {
     font-size: 0.95rem;
     @include box-green;
     box-shadow: 5px 5px 15px rgba(0, 115, 153, 0.25);
-    transition: all 0.5s ease;
+    @media (prefers-reduced-motion: no-preference) {
+      transition: all 0.5s ease;
+    }
 
     &::after {
       content: "";
@@ -147,7 +154,9 @@ a {
   font-size: $icon-size;
   color: $text-colour-light;
   //color: light-dark($text-colour-light, $text-colour-dark);
-  transition: opacity 0.5s ease, color 0.5s ease;
+  @media (prefers-reduced-motion: no-preference) {
+    transition: opacity 0.5s ease, color 0.5s ease;
+  }
 
   &:hover { opacity: .6; }
 }
@@ -155,9 +164,11 @@ a {
 
 .show {
   opacity: 1;
-  transition: visibility 1s linear;
-  -webkit-animation: 0.75s fadeIn ease-in;
-  animation: 0.75s fadeIn ease-in;
+  @media (prefers-reduced-motion: no-preference) {
+    transition: visibility 1s linear;
+    -webkit-animation: 0.75s fadeIn ease-in;
+    animation: 0.75s fadeIn ease-in;
+  }
 }
 
 
@@ -204,7 +215,9 @@ $nav-height: 60px;
   float: left;
   z-index: 100;
   cursor: pointer;
-  transition: 0.6s;
+  @media (prefers-reduced-motion: no-preference) {
+    transition: 0.6s;
+  }
 
   &:hover div {
     background-color: #00ace6;
@@ -214,7 +227,9 @@ $nav-height: 60px;
     height: 5px;
     margin: 6px 0;
     background-color: $text-mid-light;
-    transition: 0.6s;
+    @media (prefers-reduced-motion: reduce) {
+      transition: 0.6s;
+    }
   }
   &.change {
     position: fixed;
@@ -253,7 +268,9 @@ $nav-height: 60px;
   top: 0;
   left: 0;
   background-color: #01334b;
-  transition: 0.5s;
+  @media (prefers-reduced-motion: no-preference) {
+    transition: 0.5s;
+  }
 
   &.open {
     width: 250px;
@@ -268,7 +285,9 @@ $nav-height: 60px;
     display: block;
     font-size: 1.25rem;
     color: #f2f2f2;
-    transition: 0.3s;
+    @media (prefers-reduced-motion: no-preference) {
+      transition: 0.3s;
+    }
 
     &:hover  {
       color: #fff;
@@ -323,8 +342,10 @@ $nav-height: 60px;
       right: 0;
       bottom: 0;
       background-color: #ccc;
-      -webkit-transition: .4s;
-      transition: .4s;
+      @media (prefers-reduced-motion: no-preference) {
+        -webkit-transition: .4s;
+        transition: .4s;
+      }
     }
 
     .toggle:before {
@@ -335,8 +356,10 @@ $nav-height: 60px;
       left: 4px;
       bottom: 4px;
       background-color: white;
-      -webkit-transition: .4s;
-      transition: .4s;
+      @media (prefers-reduced-motion: no-preference) {
+        -webkit-transition: .4s;
+        transition: .4s;
+      }
     }
 
     input:checked + .toggle {
@@ -376,20 +399,14 @@ header {
   width: 100%;
   z-index: 3;
   position: absolute;
-  top: 20%;
+  top: 15%;
   left: 0;
 
-  h1 {
-    color: #ccd9ff;
-    -webkit-animation: 5s cycleColour linear infinite;
-    animation: 5s cycleColour linear infinite;
-  }
+  h1 { color: #ccd9ff; }
   h1:first-of-type {
     font-size: 3vw;
     color: #fff;
     text-shadow: 4px 4px $text-accent-light;
-     -webkit-animation: none;
-    animation: none;
   }
   h2 {
     margin-top: 2%;
@@ -412,16 +429,16 @@ header {
 }
 #mountains {
   width: 100%;
-  height: 30%;
+  height: 45%;
   position: absolute;
   bottom: 0;
   z-index: 2;
   background-size: cover;
-  background-image: url(images/header/mountains.png);
+  background-image: url(images/header/temp-header.png);
 }
 #mountain-fade {
   width: 100%;
-  height: 50%;
+  height: 40%;
   position: absolute;
   bottom: 0;
   background:  linear-gradient(to bottom, rgba(4, 4, 41, 0), rgba(4, 4, 41, 1));
@@ -439,8 +456,39 @@ header {
 #stars4 {
   background-image: url(images/header/stars4.png);
 }
+#more {
+  position: absolute;
+  top: 40%;
+  left: 48%;
+  z-index: 3;
+  cursor: pointer;
+  font-size: 3rem;
+  text-align: center;
+  color: #fff;
+  text-shadow: 4px 4px $text-accent-light;
+}
+#attribution {
+  width: 100%;
+  position: absolute;
+  bottom: 0.5rem;
+  left: 0;
+  z-index: 2;
+  font-size: 0.75rem;
+  color: $text-accent-light;
+  text-align: center;
+  a { text-decoration: underline; }
+}
+// Header animations
 @media (prefers-reduced-motion: no-preference) {
-  #stars1 {
+  header:hover {
+    .stars, #more { will-change: opacity; }
+    h1:not(:first-of-type) { will-change: color; }
+  }
+  h1:not(:first-of-type) {
+    -webkit-animation: 5s cycleColour linear infinite;
+    animation: 5s cycleColour linear infinite;
+  }
+  /*#stars1 {
     -webkit-animation: 5.25s twinkleLight ease infinite;
     animation: 5.25s twinkleLight ease infinite;
   }
@@ -455,22 +503,11 @@ header {
   #stars4 {
     -webkit-animation: 2.15s twinkleDeep ease infinite;
     animation: 2.15s twinkleDeep ease infinite;
-  }
+  }*/
   #more {
     -webkit-animation: 3.5s twinkleLight ease infinite;
     animation: 3.5s twinkleLight ease infinite;
   }
-}
-#more {
-  position: absolute;
-  top: 55%;
-  left: 48%;
-  z-index: 3;
-  cursor: pointer;
-  font-size: 3rem;
-  text-align: center;
-  color: #fff;
-  text-shadow: 4px 4px $text-accent-light;
 }
 
 
@@ -610,7 +647,9 @@ section#programming {
     &.top {
       padding: 0.25rem 0.75rem;
       background-color: $accent-blue-light;
-      transition: background-color 0.5s ease;
+      @media (prefers-reduced-motion: no-preference) {
+        transition: background-color 0.5s ease;
+      }
       &:not(:first-child) {
           margin-top: 0.5rem;
       }
@@ -643,7 +682,9 @@ section#websites {
     margin-bottom: 3%;
     padding: 3% 3% 2%;
     cursor: pointer;
-    transition: background-color 0.5s ease;
+    @media (prefers-reduced-motion: no-preference) {
+      transition: background-color 0.5s ease;
+    }
 
     &.selected {
       background-color: $accent-blue-light;
@@ -679,7 +720,9 @@ section#websites {
     font-weight: bold;
     color: $text-accent-light;
     background-color: $accent-blue-light;
-    transition: background-color 0.5s ease;
+    @media (prefers-reduced-motion: no-preference) {
+      transition: background-color 0.5s ease;
+    }
   }
   #view-more a {
     padding: 1% 2%;
@@ -688,7 +731,9 @@ section#websites {
     color: $text-accent-light;
     background-color: #fff;
     border: 1px solid $main-blue-light;
-    transition: 0.5s ease;
+    @media (prefers-reduced-motion: no-preference) {
+      transition: 0.5s ease;
+    }
 
     &:hover {
       box-shadow: 5px 5px 15px rgba(0, 115, 153, 0.25);
@@ -760,7 +805,9 @@ section#art {
     opacity: 1;
   }
   img {
-    transition: opacity 1s ease;
+    @media (prefers-reduced-motion: no-preference) {
+      transition: opacity 1s ease;
+    }
     &:hover { opacity: 0.5; }
   }
 }
@@ -772,7 +819,9 @@ section#art {
   opacity: 0;
   color: #fff;
   background-color: rgba(0,0,0,0.5);
-  transition: opacity 1s ease;
+  @media (prefers-reduced-motion: no-preference) {
+    transition: opacity 1s ease;
+  }
 }
 #modal {
   width: 100vw;
@@ -802,7 +851,9 @@ section#art {
     cursor: pointer;
     font-size: 75px;
     color: $main-blue-light;
-    transition: color 0.5s;
+    @media (prefers-reduced-motion: no-preference) {
+      transition: color 0.5s;
+    }
 
     &:hover { color: #00bfff; }
   }
@@ -901,7 +952,10 @@ footer {
   /* Header */
   #name h1 { font-size: 12vw; }
   #name h1:first-of-type { font-size: 7vw!important; }
-  #more { left: 43%; }
+  #more {
+    top: 50%;
+    left: 43%;
+  }
 
   /* Nav */
   .change { margin-left: 87vw; }
@@ -912,7 +966,9 @@ footer {
     font-size: 2rem;
     text-align: center;
     color: #f2f2f2;
-    transition: 0.3s;
+    @media (prefers-reduced-motion: no-preference) {
+      transition: 0.3s;
+    }
   }
   .drop-content { margin: 0; }
   #nav-name { display: none; }
