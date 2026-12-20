@@ -481,7 +481,7 @@ header {
 // Header animations
 @media (prefers-reduced-motion: no-preference) {
   header:hover {
-    .stars, #more { will-change: opacity; }
+    /*.stars, */#more { will-change: opacity; }
     h1:not(:first-of-type) { will-change: color; }
   }
   h1:not(:first-of-type) {
