@@ -1,0 +1,2466 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="2678.7661"
+   height="1135.1842"
+   viewBox="0 0 2678.7662 1135.1842"
+   version="1.1"
+   xml:space="preserve"
+   style="clip-rule:evenodd;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5"
+   id="svg112"
+   sodipodi:docname="corne-layout.svg"
+   inkscape:version="1.4.4 (dcaf3e7d, 2026-05-05)"
+   inkscape:export-filename="corne.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:serif="http://www.serif.com/"><defs
+   id="defs112"><inkscape:path-effect
+     effect="fillet_chamfer"
+     id="path-effect21"
+     is_visible="true"
+     lpeversion="1"
+     nodesatellites_param="F,0,0,1,0,10,0,1 @ F,0,0,1,0,10,0,1 @ F,0,0,1,0,10,0,1 @ F,0,0,1,0,10,0,1"
+     radius="10"
+     unit="px"
+     method="auto"
+     mode="F"
+     chamfer_steps="1"
+     flexible="false"
+     use_knot_distance="true"
+     apply_no_radius="true"
+     apply_with_radius="true"
+     only_selected="false"
+     hide_knots="false" /><inkscape:path-effect
+     effect="fillet_chamfer"
+     id="path-effect19"
+     is_visible="true"
+     lpeversion="1"
+     nodesatellites_param="F,0,0,1,0,25.667443,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,40.998395,0,1 @ F,0,0,1,0,20.223494,0,1 @ F,0,0,1,0,24.889653,0,1 @ F,0,0,1,0,4.5964558,0,1 @ F,0,0,1,0,21.653862,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,19.62657,0,1 @ F,0,0,1,0,26.934986,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,21.252227,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,37.613146,0,1 @ F,0,0,1,0,49.596872,0,1 @ F,0,0,1,0,27.659525,0,1 @ F,0,0,1,0,19.89368,0,1 @ F,0,0,1,0,22.163377,0,1"
+     radius="0"
+     unit="px"
+     method="auto"
+     mode="F"
+     chamfer_steps="1"
+     flexible="false"
+     use_knot_distance="true"
+     apply_no_radius="true"
+     apply_with_radius="true"
+     only_selected="false"
+     hide_knots="false" /><inkscape:path-effect
+     effect="fillet_chamfer"
+     id="path-effect14"
+     is_visible="true"
+     lpeversion="1"
+     nodesatellites_param="F,0,0,1,0,10,0,1 @ F,0,0,1,0,10,0,1 @ F,0,0,1,0,10,0,1 @ F,0,0,1,0,10,0,1"
+     radius="10"
+     unit="px"
+     method="auto"
+     mode="F"
+     chamfer_steps="1"
+     flexible="false"
+     use_knot_distance="true"
+     apply_no_radius="true"
+     apply_with_radius="true"
+     only_selected="false"
+     hide_knots="false" /><inkscape:path-effect
+     effect="fillet_chamfer"
+     id="path-effect12"
+     is_visible="true"
+     lpeversion="1"
+     nodesatellites_param="F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1"
+     radius="0"
+     unit="px"
+     method="auto"
+     mode="F"
+     chamfer_steps="1"
+     flexible="false"
+     use_knot_distance="true"
+     apply_no_radius="true"
+     apply_with_radius="true"
+     only_selected="false"
+     hide_knots="false" /><inkscape:path-effect
+     effect="fillet_chamfer"
+     id="path-effect10"
+     is_visible="true"
+     lpeversion="1"
+     nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1"
+     radius="0"
+     unit="px"
+     method="auto"
+     mode="F"
+     chamfer_steps="1"
+     flexible="false"
+     use_knot_distance="true"
+     apply_no_radius="true"
+     apply_with_radius="true"
+     only_selected="false"
+     hide_knots="false" /><inkscape:path-effect
+     effect="fillet_chamfer"
+     id="path-effect8"
+     is_visible="true"
+     lpeversion="1"
+     nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,0,0,1"
+     radius="0"
+     unit="px"
+     method="auto"
+     mode="F"
+     chamfer_steps="1"
+     flexible="false"
+     use_knot_distance="true"
+     apply_no_radius="true"
+     apply_with_radius="true"
+     only_selected="false"
+     hide_knots="false" /><inkscape:path-effect
+     effect="fillet_chamfer"
+     id="path-effect7"
+     is_visible="true"
+     lpeversion="1"
+     nodesatellites_param="F,0,0,1,0,25.667443,0,1 @ F,0,0,1,0,0,0,1 @ F,0,0,1,0,40.998395,0,1 @ F,0,0,1,0,20.223494,0,1 @ F,0,0,1,0,24.889653,0,1 @ F,0,0,1,0,4.5964558,0,1 @ F,0,0,1,0,21.653862,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,19.62657,0,1 @ F,0,0,1,0,26.934986,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,21.252227,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,37.613146,0,1 @ F,0,0,1,0,49.596872,0,1 @ F,0,0,1,0,27.659525,0,1 @ F,0,0,1,0,19.89368,0,1 @ F,0,0,1,0,22.163377,0,1"
+     radius="0"
+     unit="px"
+     method="auto"
+     mode="F"
+     chamfer_steps="1"
+     flexible="false"
+     use_knot_distance="true"
+     apply_no_radius="true"
+     apply_with_radius="true"
+     only_selected="false"
+     hide_knots="false" /><inkscape:path-effect
+     effect="fillet_chamfer"
+     id="path-effect2"
+     is_visible="true"
+     lpeversion="1"
+     nodesatellites_param="F,0,0,1,0,10,0,1 @ F,0,0,1,0,10,0,1 @ F,0,0,1,0,10,0,1 @ F,0,0,1,0,10,0,1"
+     radius="10"
+     unit="px"
+     method="auto"
+     mode="F"
+     chamfer_steps="1"
+     flexible="false"
+     use_knot_distance="true"
+     apply_no_radius="true"
+     apply_with_radius="true"
+     only_selected="false"
+     hide_knots="false" /><inkscape:path-effect
+     effect="fillet_chamfer"
+     id="path-effect7-7"
+     is_visible="true"
+     lpeversion="1"
+     nodesatellites_param="F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1 @ F,0,0,1,0,1,0,1"
+     radius="0"
+     unit="px"
+     method="auto"
+     mode="F"
+     chamfer_steps="1"
+     flexible="false"
+     use_knot_distance="true"
+     apply_no_radius="true"
+     apply_with_radius="true"
+     only_selected="false"
+     hide_knots="false" /><inkscape:path-effect
+     effect="fillet_chamfer"
+     id="path-effect2-9"
+     is_visible="true"
+     lpeversion="1"
+     nodesatellites_param="F,0,0,1,0,10,0,1 @ F,0,0,1,0,10,0,1 @ F,0,0,1,0,10,0,1 @ F,0,0,1,0,10,0,1"
+     radius="10"
+     unit="px"
+     method="auto"
+     mode="F"
+     chamfer_steps="1"
+     flexible="false"
+     use_knot_distance="true"
+     apply_no_radius="true"
+     apply_with_radius="true"
+     only_selected="false"
+     hide_knots="false" /></defs><sodipodi:namedview
+   id="namedview112"
+   pagecolor="#ffffff"
+   bordercolor="#000000"
+   borderopacity="0.25"
+   inkscape:showpageshadow="2"
+   inkscape:pageopacity="0.0"
+   inkscape:pagecheckerboard="0"
+   inkscape:deskcolor="#d1d1d1"
+   inkscape:zoom="0.69330089"
+   inkscape:cx="816.38436"
+   inkscape:cy="388.72011"
+   inkscape:window-width="1280"
+   inkscape:window-height="772"
+   inkscape:window-x="0"
+   inkscape:window-y="0"
+   inkscape:window-maximized="0"
+   inkscape:current-layer="Text19"
+   showgrid="false"><inkscape:grid
+     id="grid7"
+     units="px"
+     originx="0"
+     originy="0"
+     spacingx="1"
+     spacingy="1"
+     empcolor="#0099e5"
+     empopacity="0.30196078"
+     color="#0099e5"
+     opacity="0.14901961"
+     empspacing="5"
+     enabled="true"
+     visible="false" /></sodipodi:namedview>
+    <g
+   id="Right"
+   transform="matrix(-1,0,0,1,3096.4551,-258.78999)">
+        <g
+   id="g18"
+   serif:id="Case"
+   transform="matrix(-1,0,0,1,2993.6694,233.85)"
+   inkscape:label="Case-R"
+   style="clip-rule:evenodd;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5">
+            <path
+   d="m 1701.42,137.591 c 0,8.284 -6.72,15 -15,15 h -355.67 c -7.96,0 -15.59,3.16 -21.21,8.786 -5.63,5.627 -8.79,13.257 -8.79,21.214 v 717.996 c 0,3.377 1.14,6.655 3.23,9.303 19.56,24.738 122.59,155.05 164.04,207.48 9.74,12.32 27.35,15.04 40.36,6.22 39.09,-26.49 115.59,-78.33 130.72,-88.58 1.73,-1.18 3.7,-1.98 5.77,-2.35 34.08,-6.11 335.88,-60.184 397.06,-71.145 6.64,-1.191 12.1,-5.928 14.22,-12.34 8.33,-25.244 29.53,-89.501 37.83,-114.634 2.03,-6.147 7.77,-10.299 14.24,-10.299 h 409.02 c 7.96,0 15.59,-3.161 21.21,-8.787 5.63,-5.626 8.79,-13.257 8.79,-21.213 V 201.127 c 0,-16.569 -5.3248,-61.29946 -21.8944,-61.40917 l -153.0288,-1.0132 c -16.5696,-0.1097 -28.9868,18.99037 -28.9868,2.42237 v -4.585 c 0,-7.956 -3.17,-15.587 -8.79,-21.213 -5.63,-5.626 -13.26,-8.787 -21.21,-8.787 h -150.44 c -3.98,0 -7.79,-1.58 -10.6,-4.393 -2.82,-2.813 -4.4,-6.629 -4.4,-10.607 v -9.827 c 0,-16.568 -13.43,-30 -30,-30 h -176.2 c -16.57,0 -30,13.432 -30,30 v 9.827 c 0,8.284 -6.71,15 -15,15 h -165.27 c -16.57,0 -30,13.432 -30,30 z"
+   style="display:none;fill:#101d34;fill-opacity:1;stroke:#233d6e;stroke-width:15;stroke-dasharray:none;stroke-opacity:1"
+   id="path15"
+   inkscape:label="Base-LC"
+   sodipodi:nodetypes="ssscsscscccccssscsssssscsscssssssssss" /><path
+   style="clip-rule:evenodd;fill:#101d34;fill-rule:evenodd;stroke:#254074;stroke-width:15.4094;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-opacity:1;paint-order:normal"
+   d="m 1998.528,970.69683 -366.609,54.24317 -177.7739,75.9053 a 41.42979,41.42979 21.578799 0 1 -54.1982,-21.4354 l -94.8923,-215.955 a 96.296075,96.296075 78.13947 0 1 -8.1356,-38.7384 V 153.82964 c 0,-13.74617 11.1435,-24.86681 24.8896,-24.84371 140.7855,0.23653 217.908,-0.0405 373.5143,-0.0459 2.5384,-9e-5 4.5961,-2.05798 4.5961,-4.59654 v -2.74968 a 21.547976,21.547976 135.14043 0 1 21.6536,-21.54771 l 181.3464,0.88895 a 1.034116,1.034116 136.24173 0 0 1.0384,-0.994361 l 0.2073,-5.38867 a 20.306592,20.306592 136.227 0 1 20.3807,-19.525951 l 181.3389,0.795695 a 26.204187,26.204187 42.895414 0 1 27.0347,25.118187 h 187.7478 a 21.252227,21.252227 45 0 1 21.2522,21.25223 v 10.74777 a 1,1 45 0 0 1,1 h 178.3869 a 37.574343,37.574343 45.029569 0 1 37.5743,37.61313 l -0.5936,575.08578 a 49.587026,49.587026 135.06483 0 1 -49.648,49.53581 l -163.0601,-0.20068 a 27.693587,27.693587 45.035257 0 1 -27.6595,-27.69356 15.25323,15.25323 22.745989 0 0 -19.8937,-8.34048 h -168.9429 a 32.765413,32.765413 145.92456 0 0 -30.4118,20.57132 l -65.1991,162.605 a 44.696145,44.696145 141.71637 0 1 -34.9435,27.58052 z"
+   id="path16"
+   sodipodi:nodetypes="ccccccccccccccccccc"
+   inkscape:path-effect="#path-effect19"
+   inkscape:original-d="m 2023.919,966.93999 -392,58.00001 -215.4791,92.0045 -119.5209,-272.00451 v -716 c 158.5386,0.31807 235.2852,0 403,0 v -29 l 204,1 1,-26 227.9,1 0.1,25 h 209 v 33 h 217 l -0.6836,662.29576 -240.3164,-0.29576 v -36 h -211 z" />
+        <path
+   style="clip-rule:evenodd;display:inline;fill:#233d6e;fill-opacity:1;fill-rule:evenodd;stroke:#233d6e;stroke-width:10;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-dasharray:none;stroke-opacity:1"
+   d="m 1491.1331,418.38383 -4.1653,558.81351 a 14.643367,14.643367 56.09777 0 0 9.2124,13.70829 l 164.5324,65.70327 a 6.7546401,6.7546401 145.80609 0 0 9.2596,-6.2914 L 1668.25,418.97933 a 10.061093,10.061093 45.018187 0 0 -10.0272,-10.03359 l -157.0153,-0.528 a 10.040992,10.040992 135.30986 0 0 -10.0744,9.96609 z"
+   id="path18"
+   sodipodi:nodetypes="ccccc"
+   inkscape:label="Cover-LC"
+   transform="matrix(-0.90305374,0,0,1.000745,2829.884,-255.2989)"
+   inkscape:path-effect="#path-effect21"
+   inkscape:original-d="m 1491.2076,408.38411 -4.3143,578.81295 183.1062,73.12044 -1.7768,-651.33813 z" /></g>
+        <g
+   transform="translate(800.684,-19.28101)"
+   id="g14"
+   inkscape:label="R3-R">
+            <g
+   id="C5"
+   inkscape:label="C5-RR3"
+   transform="translate(-8,-22)">
+                <g
+   id="R3-C5"
+   serif:id="R3 C5"
+   transform="translate(-801.022,423.354)"
+   inkscape:label="Key-RR3C5">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#fbfaf7;fill-opacity:1;stroke:#ded5bd;stroke-width:4px;stroke-opacity:1"
+   id="path2" />
+                </g>
+                <g
+   id="Text"
+   style="clip-rule:evenodd;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5"
+   transform="matrix(-1,0,0,1,1386.8,631.721)"
+   inkscape:label="Text-RR3C5">
+                        <g
+   id="_01"
+   serif:id="0"
+   transform="translate(-1.218708)"
+   inkscape:label="0-RR3C5T">
+                            <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:80px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text2"
+   inkscape:label="/">/</text>
+                            
+                            <text
+   x="1641.8199"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text3"
+   inkscape:label="-">-</text>
+                        </g>
+                    </g>
+            </g>
+            <g
+   id="C4"
+   inkscape:label="C4-RR3"
+   transform="translate(-0.4669078,7.1612895)">
+                <g
+   id="R3-C4"
+   serif:id="R3 C4"
+   transform="translate(-600.303,357.854)"
+   inkscape:label="Key-RR3C4">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#fbfaf7;fill-opacity:1;stroke:#ded5bd;stroke-width:4px;stroke-opacity:1"
+   id="path3" />
+                </g>
+                <g
+   id="Text1"
+   serif:id="Text"
+   transform="translate(-801.12,301.29)"
+   inkscape:label="Text-RR3C4">
+                    <g
+   id="_2"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5238.8065,-88.259577)"
+   inkscape:label="2-RR3C4T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#2aad8c;fill-opacity:1"
+   id="text4"
+   inkscape:label="3">3</text>
+                    </g>
+                    <g
+   id="_1"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5342.6141,-98.408379)"
+   inkscape:label="1-RR3C4T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:27.428px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text5"
+   inkscape:label="|">|</text>
+                    </g>
+                    <g
+   id="_02"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2405.1301,255.24744)"
+   inkscape:label="0-RR3C4T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text6"
+   inkscape:label=",:">,   ;</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C3"
+   inkscape:label="C3-RR3"
+   transform="translate(8,36)">
+                <g
+   id="R3-C3"
+   serif:id="R3 C3"
+   transform="translate(-400.187,302.215)"
+   inkscape:label="Key-RR3C3">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#fbfaf7;fill-opacity:1;stroke:#ded5bd;stroke-width:4px;stroke-opacity:1"
+   id="path6" />
+                </g>
+                <g
+   id="Text2"
+   serif:id="Text"
+   transform="translate(-602.774,246.714)"
+   inkscape:label="Text-RR3C3">
+                    <g
+   id="_21"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5246.4815,-94.514195)"
+   inkscape:label="3-RR3C3T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#2aad8c;fill-opacity:1"
+   id="text7"
+   inkscape:label="2">2</text>
+                    </g>
+                    <g
+   id="_11"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5349.4939,-104.42129)"
+   inkscape:label="1-RR3C3T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:27.428px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text8"
+   inkscape:label="]">]</text>
+                    </g>
+                    <g
+   id="_03"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2407.8733,258.12092)"
+   inkscape:label="0-RR3C3T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text9"
+   inkscape:label=".:">.   :</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C2"
+   inkscape:label="C2-RR3"
+   transform="translate(16,6)">
+                <g
+   id="R3-C2"
+   serif:id="R3 C2"
+   transform="translate(-200.093,357.854)"
+   inkscape:label="Key-RR3C2">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#fbfaf7;fill-opacity:1;stroke:#ded5bd;stroke-width:4px;stroke-opacity:1"
+   id="path9" />
+                </g>
+                <g
+   id="Text3"
+   serif:id="Text"
+   transform="translate(-400.934,302.27)"
+   inkscape:label="Text-RR3C2">
+                    <g
+   id="_22"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5237.0759,-89.200514)"
+   inkscape:label="2-RR3C2T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#2aad8c;fill-opacity:1"
+   id="text10"
+   inkscape:label="1">1</text>
+                    </g>
+                    <g
+   id="_12"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5344.1944,-103.253)"
+   inkscape:label="1-RR3C2T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:27.428px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text11"
+   inkscape:label="[">[</text>
+                    </g>
+                    <g
+   id="_04"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2372.4359,276.00672)"
+   inkscape:label="0-RR3C2T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text12"
+   inkscape:label="P">P</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C1"
+   inkscape:label="C1-RR3"
+   transform="translate(24,-8)">
+                <g
+   id="R3-C1"
+   serif:id="R3 C1"
+   transform="translate(0.0454817,401.618)"
+   inkscape:label="Key-RR3C1">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#fbfaf7;fill-opacity:1;stroke:#ded5bd;stroke-width:4px;stroke-opacity:1"
+   id="path12" />
+                </g>
+                <g
+   id="Text4"
+   serif:id="Text"
+   transform="translate(-199.452,342.696)"
+   inkscape:label="Text-RR3C1">
+                    <g
+   id="_23"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5227.4039,-82.431457)"
+   inkscape:label="2-RR3C1T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#2aad8c;fill-opacity:1"
+   id="text13"
+   inkscape:label="/">/</text>
+                    </g>
+                    <g
+   id="_05"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2375.78,277.38)"
+   inkscape:label="0-RR3C1T">
+                        
+                        <text
+   x="1571.118"
+   y="299.46103"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text14"
+   inkscape:label="K">K</text>
+                    </g>
+                </g>
+            </g>
+        </g>
+        <g
+   transform="translate(600.545,-71.74601)"
+   id="g30"
+   inkscape:label="R2-R">
+            <g
+   id="C51"
+   serif:id="C5"
+   inkscape:label="C5-RR2"
+   transform="translate(-8,-22)">
+                <g
+   id="R2-C5"
+   serif:id="R2 C5"
+   transform="translate(-600.884,267.128)"
+   inkscape:label="Key-RR2C5">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#90e6d0;fill-opacity:1;stroke:#2ecba3;stroke-width:4px;stroke-opacity:1"
+   id="path14" />
+                </g>
+                <g
+   id="Text5"
+   serif:id="Text"
+   transform="translate(-802.46,211.284)"
+   inkscape:label="Text-RR2C5">
+                    <g
+   id="_24"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5239.62,-84.2659)"
+   inkscape:label="2-RR2C5T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#2aad8c;fill-opacity:1"
+   id="text15"
+   inkscape:label="0">0</text>
+                    </g>
+                    <g
+   id="_13"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5347.399,-84.461213)"
+   inkscape:label="1-RR2C5T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text16"
+   inkscape:label="&gt;">&gt;</text>
+                    </g>
+                    <g
+   id="_06"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2353.7129,275.19368)"
+   inkscape:label="0-RR2C5T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text17"
+   inkscape:label="I">I</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C41"
+   serif:id="C4"
+   inkscape:label="C4-RR2"
+   transform="translate(-0.4669078,7.1612895)">
+                <g
+   id="R2-C4"
+   serif:id="R2 C4"
+   transform="translate(-400.165,201.628)"
+   inkscape:label="Key-RR2C4">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#90e6d0;fill-opacity:1;stroke:#2ecba3;stroke-width:4px;stroke-opacity:1"
+   id="path17" />
+                </g>
+                <g
+   id="Text6"
+   serif:id="Text"
+   transform="translate(-602.345,146.078)"
+   inkscape:label="Text-RR2C4">
+                    <g
+   id="_25"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5240.3853,-85.579)"
+   inkscape:label="2-RR2C3T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#2aad8c;fill-opacity:1"
+   id="text18"
+   inkscape:label="6">6</text>
+                    </g>
+                    <g
+   id="_14"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5357.4717,-85.579)"
+   inkscape:label="1-RR2C4T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text19"
+   inkscape:label="&lt;">&lt;</text>
+                    </g>
+                    <g
+   id="_07"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2373.7701,273.87374)"
+   inkscape:label="0-RR2C4T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text20"
+   inkscape:label="E">E</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C31"
+   serif:id="C3"
+   inkscape:label="C3-RR2"
+   transform="translate(8,36)">
+                <g
+   id="R2-C3"
+   serif:id="R2 C3"
+   transform="translate(-200.049,145.989)"
+   inkscape:label="Key-R2C3">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#90e6d0;fill-opacity:1;stroke:#2ecba3;stroke-width:4px;stroke-opacity:1"
+   id="path20" />
+                </g>
+                <g
+   id="Text7"
+   serif:id="Text"
+   transform="translate(-399.705,88.3043)"
+   inkscape:label="Text-RR2C3">
+                    <g
+   id="_26"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5237.8433,-86.779239)"
+   inkscape:label="2-RR2C3T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#2aad8c;fill-opacity:1"
+   id="text21"
+   inkscape:label="5">5</text>
+                    </g>
+                    <g
+   id="_15"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5350.58,-97.3714)"
+   inkscape:label="1-RR2C3T">
+                        
+                        <text
+   x="1765.4023"
+   y="292.52612"
+   style="font-size:27.428px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text22"
+   inkscape:label=")">)</text>
+                    </g>
+                    <g
+   id="_08"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2371.9987,273.39673)"
+   inkscape:label="0-RR2C3T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text23"
+   inkscape:label="A">A</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C21"
+   serif:id="C2"
+   inkscape:label="C2-RR2"
+   transform="translate(16,6)">
+                <g
+   id="R2-C2"
+   serif:id="R2 C2"
+   transform="translate(0.0445797,201.628)"
+   inkscape:label="Key-RR2C2">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#90e6d0;fill-opacity:1;stroke:#2ecba3;stroke-width:4px;stroke-opacity:1"
+   id="path23" />
+                </g>
+                <g
+   id="Text8"
+   serif:id="Text"
+   transform="translate(-199.365,149.625)"
+   inkscape:label="Text-RR2C2">
+                    <g
+   id="_27"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5240.06,-92.586201)"
+   inkscape:label="2-RR2C2T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#2aad8c;fill-opacity:1"
+   id="text24"
+   inkscape:label="4">4</text>
+                    </g>
+                    <g
+   id="_16"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5350.66,-102.96938)"
+   inkscape:label="1-RR2C2T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:27.428px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text25"
+   inkscape:label="(">(</text>
+                    </g>
+                    <g
+   id="_09"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2373.9586,271.83625)"
+   inkscape:label="0-RR2C2T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text26"
+   inkscape:label="H">H</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C11"
+   serif:id="C1"
+   inkscape:label="C1-RR2"
+   transform="translate(24,-8)">
+                <g
+   id="R2-C1"
+   serif:id="R2 C1"
+   transform="translate(200.184,245.392)"
+   inkscape:label="Key-RR2C1">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#90e6d0;fill-opacity:1;stroke:#2ecba3;stroke-width:4px;stroke-opacity:1"
+   id="path26" />
+                </g>
+                <g
+   id="Text9"
+   serif:id="Text"
+   transform="translate(-2.72378,186.791)"
+   inkscape:label="Text-RR2C1">
+                    <g
+   id="_28"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5242.885,-84.0245)"
+   inkscape:label="2-RR2C1T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#2aad8c;fill-opacity:1"
+   id="text27"
+   inkscape:label="=">=</text>
+                    </g>
+                    <g
+   id="_17"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5358.6147,-83.633873)"
+   inkscape:label="1-RR2C1T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text28"
+   inkscape:label="?">?</text>
+                    </g>
+                    <g
+   id="_010"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2370.5964,275.48972)"
+   inkscape:label="0-RR2C1T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text29"
+   inkscape:label="Y">Y</text>
+                    </g>
+                </g>
+            </g>
+        </g>
+        <g
+   id="R1"
+   transform="translate(400.452,-129.684)"
+   inkscape:label="R1-R">
+            <g
+   id="g33"
+   inkscape:label="C5-RR1"
+   transform="translate(-8,-26.80001)">
+                <g
+   id="R1-C5"
+   serif:id="R1 C5"
+   transform="translate(-400.835,121.139)"
+   inkscape:label="Key-RR1C5">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#83d2ef;fill-opacity:1;stroke:#1896c4;stroke-width:4px;stroke-opacity:1"
+   id="path30" />
+                </g>
+                <g
+   id="Text10"
+   serif:id="Text"
+   transform="translate(-606.291,68.2783)"
+   inkscape:label="Text-RR1C5">
+                    <g
+   id="_18"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5351.8769,-85.293304)"
+   inkscape:label="1-RR1C5T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text31"
+   inkscape:label="~">~</text>
+                    </g>
+                    <g
+   id="_011"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2367.6027,272.237)"
+   inkscape:label="0-RR1C5T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text32"
+   inkscape:label="J">J</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C42"
+   serif:id="C4"
+   inkscape:label="C4-RR1"
+   transform="translate(-0.4669078,2.3612795)">
+                <g
+   id="R1-C4"
+   serif:id="R1 C4"
+   transform="translate(-200.116,55.6384)"
+   inkscape:label="Key-RR1C4">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#83d2ef;fill-opacity:1;stroke:#1896c4;stroke-width:4px;stroke-opacity:1"
+   id="path33" />
+                </g>
+                <g
+   id="Text11"
+   serif:id="Text"
+   transform="translate(-403.24,1.58623)"
+   inkscape:label="Text-RR1C4">
+                    <g
+   id="_29"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5240.26,-87.63987)"
+   inkscape:label="2-RR1C4T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#2aad8c;fill-opacity:1"
+   id="text34"
+   inkscape:label="9">9</text>
+                    </g>
+                    <g
+   id="_19"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5355.28,-87.014867)"
+   inkscape:label="1-RR1C4T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text35"
+   inkscape:label="^">^</text>
+                    </g>
+                    <g
+   id="_012"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2377.6242,270.7408)"
+   inkscape:label="0-RR1C4T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text36"
+   inkscape:label="U">U</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C32"
+   serif:id="C3"
+   inkscape:label="C3-RR1"
+   transform="translate(8,31.19999)">
+                <path
+   id="R1-C3"
+   serif:id="R1 C3"
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#83d2ef;fill-opacity:1;stroke:#1896c4;stroke-width:4px;stroke-opacity:1"
+   inkscape:label="Key-RR2C2" />
+                <g
+   id="Text12"
+   serif:id="Text"
+   transform="translate(-200.261,-59.009)"
+   inkscape:label="Text-RR1C3">
+                    <g
+   id="_210"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5237.46,-86.231925)"
+   inkscape:label="2-RR2C3T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#2aad8c;fill-opacity:1"
+   id="text37"
+   inkscape:label="8">8</text>
+                    </g>
+                    <g
+   id="_110"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5351.1436,-96.497915)"
+   inkscape:label="1-RR2C3T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:27.428px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text38"
+   inkscape:label="}">}</text>
+                    </g>
+                    <g
+   id="_013"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2376.2993,275.82741)"
+   inkscape:label="0-RR2C3T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text39"
+   inkscape:label="O">O</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C22"
+   serif:id="C2"
+   inkscape:label="C2-RR1"
+   transform="translate(16,1.19999)">
+                <g
+   id="R1-C2"
+   serif:id="R1 C2"
+   transform="translate(200.093,55.6384)"
+   inkscape:label="Key-RR2C2">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#83d2ef;fill-opacity:1;stroke:#1896c4;stroke-width:4px;stroke-opacity:1"
+   id="path39" />
+                </g>
+                <g
+   id="Text13"
+   serif:id="Text"
+   inkscape:label="Text-RR2C2">
+                    <g
+   id="_211"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5243.0146,-89.594735)"
+   inkscape:label="2-RR2C2T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#2aad8c;fill-opacity:1"
+   id="text40"
+   inkscape:label="7">7</text>
+                    </g>
+                    <g
+   id="_111"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5352.1741,-102.03554)"
+   inkscape:label="1-RR2C2T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:27.428px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text41"
+   inkscape:label="{">{</text>
+                    </g>
+                    <g
+   id="_014"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2367.9172,279.085)"
+   inkscape:label="0-RR2C2T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text42"
+   inkscape:label="F">F</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C12"
+   serif:id="C1"
+   inkscape:label="C1-RR1"
+   transform="translate(24,-13.29991)">
+                <g
+   id="R1-C1"
+   serif:id="R1 C1"
+   transform="translate(400.232,99.4029)"
+   inkscape:label="Key-RR1C1">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#83d2ef;fill-opacity:1;stroke:#1896c4;stroke-width:4px;stroke-opacity:1"
+   id="path42" />
+                </g>
+                <g
+   id="Text14"
+   serif:id="Text"
+   transform="translate(199.963,42.2804)"
+   inkscape:label="Text-RR1C1">
+                    <g
+   id="_212"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5238.87,-54.8567)"
+   inkscape:label="2-RR1C1T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:39.182px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#2aad8c;fill-opacity:1"
+   id="text43"
+   inkscape:label="*">*</text>
+                    </g>
+                    <g
+   id="_112"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5350.6131,-36.48474)"
+   inkscape:label="1-RR1C1T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:48.978px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text44"
+   inkscape:label="`">`</text>
+                    </g>
+                    <g
+   id="_015"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2397.2545,280.92745)"
+   inkscape:label="0-RR1C1T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text45"
+   inkscape:label="'&quot;">'  &quot;</text>
+                    </g>
+                </g>
+            </g>
+        </g>
+        <g
+   id="Thumb"
+   inkscape:label="Thumb-R"
+   transform="translate(12)">
+            <g
+   id="_3"
+   serif:id="3"
+   inkscape:label="3-RT"
+   transform="translate(20,16)">
+                <g
+   id="Thumb-3"
+   serif:id="Thumb 3"
+   transform="translate(479.983,543.81)"
+   inkscape:label="Key-RT3">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#fbfaf7;fill-opacity:1;stroke:#ded5bd;stroke-width:4px;stroke-opacity:1"
+   id="path45" />
+                </g>
+                <g
+   id="Text15"
+   serif:id="Text"
+   transform="translate(271.313,499.944)"
+   inkscape:label="Text-RT3">
+                    <g
+   id="_213"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5299.79,-100.8343)"
+   inkscape:label="2-RT3T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:48.978px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#2aad8c;fill-opacity:1"
+   id="text46"
+   inkscape:label=".">.</text>
+                    </g>
+                    <g
+   id="_113"
+   serif:id="1"
+   transform="matrix(-2.5949576,0,0,2.5949576,5419.22,-145.70595)"
+   inkscape:label="1-RT3T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:23.509px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text47"
+   inkscape:label="Ctr">CTR</text>
+                    </g>
+                    <g
+   id="_016"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2420.3613,247.15005)"
+   inkscape:label="0-RT3T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:65px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text48"
+   inkscape:label="Cmd">CMD</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="_214"
+   serif:id="2"
+   inkscape:label="2-RT"
+   transform="rotate(-9.9604553,1282.5458,1048.7213)">
+                <g
+   id="Thumb-2"
+   serif:id="Thumb 2"
+   transform="rotate(20.974347,-676.37954,2737.9668)"
+   inkscape:label="Key-RT2">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#90e6d0;fill-opacity:1;stroke:#2ecba3;stroke-width:4px;stroke-opacity:1"
+   id="path48" />
+                </g>
+                <g
+   id="Text16"
+   serif:id="Text"
+   transform="rotate(21.179377,-423.96627,2192.3674)"
+   inkscape:label="Text-RT2">
+                    <g
+   id="_215"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5295.84,-68.5669)"
+   inkscape:label="2-RT2T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:48.978px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#2aad8c;fill-opacity:1"
+   id="text49"
+   inkscape:label="-">-</text>
+                    </g>
+                    <g
+   id="_114"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5337.66,-128.318)"
+   inkscape:label="1-RT2T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:23.509px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text50"
+   inkscape:label="Del">DEL</text>
+                    </g>
+                    <g
+   id="_017"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2431.97,253.693)"
+   inkscape:label="0-RT2T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:65px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text51"
+   inkscape:label="Bksp">BKSP</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="_115"
+   serif:id="1"
+   inkscape:label="1-RT"
+   transform="rotate(-11.707606,1446.9436,1124.0982)">
+                <g
+   id="Thumb-1"
+   serif:id="Thumb 1"
+   transform="matrix(0.833539,-1.13157,0.805142,0.593083,615.079,1499.96)"
+   inkscape:label="Key-RT1">
+                    <path
+   d="m 667.174,455.609 v 140.566 c 0,16.624 -9.603,30.121 -21.432,30.121 H 488.513 c -11.829,0 -21.432,-13.497 -21.432,-30.121 V 455.609 c 0,-16.625 9.603,-30.121 21.432,-30.121 h 157.229 c 11.829,0 21.432,13.496 21.432,30.121 z"
+   style="fill:#83d2ef;fill-opacity:1;stroke:#1896c4;stroke-width:3.28px;stroke-opacity:1"
+   id="path51" />
+                </g>
+                <g
+   id="Text17"
+   serif:id="Text"
+   transform="rotate(-53.841379,1723.6687,144.4283)"
+   inkscape:label="Text-RT1">
+                    <g
+   id="_216"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5303.32,-73.8472)"
+   inkscape:label="2-RT1T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:39.182px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#2aad8c;fill-opacity:1"
+   id="text52"
+   inkscape:label="+">+</text>
+                    </g>
+                    <g
+   id="_018"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2452.52,248.062)"
+   inkscape:label="0-RT1T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:65px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text53"
+   inkscape:label="Enter">ENTER</text>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+    <g
+   id="Left"
+   transform="translate(-427.191,-259.68899)">
+        <g
+   id="Case1"
+   serif:id="Case"
+   transform="matrix(-1,0,0,1,2994.11,234.749)"
+   inkscape:label="Case-L">
+            <path
+   d="m 1701.42,137.591 c 0,8.284 -6.72,15 -15,15 h -355.67 c -7.96,0 -15.59,3.16 -21.21,8.786 -5.63,5.627 -8.79,13.257 -8.79,21.214 v 717.996 c 0,3.377 1.14,6.655 3.23,9.303 19.56,24.738 122.59,155.05 164.04,207.48 9.74,12.32 27.35,15.04 40.36,6.22 39.09,-26.49 115.59,-78.33 130.72,-88.58 1.73,-1.18 3.7,-1.98 5.77,-2.35 34.08,-6.11 335.88,-60.184 397.06,-71.145 6.64,-1.191 12.1,-5.928 14.22,-12.34 8.33,-25.244 29.53,-89.501 37.83,-114.634 2.03,-6.147 7.77,-10.299 14.24,-10.299 h 409.02 c 7.96,0 15.59,-3.161 21.21,-8.787 5.63,-5.626 8.79,-13.257 8.79,-21.213 V 201.127 c 0,-16.569 -5.3248,-61.29946 -21.8944,-61.40917 l -153.0288,-1.0132 c -16.5696,-0.1097 -28.9868,18.99037 -28.9868,2.42237 v -4.585 c 0,-7.956 -3.17,-15.587 -8.79,-21.213 -5.63,-5.626 -13.26,-8.787 -21.21,-8.787 h -150.44 c -3.98,0 -7.79,-1.58 -10.6,-4.393 -2.82,-2.813 -4.4,-6.629 -4.4,-10.607 v -9.827 c 0,-16.568 -13.43,-30 -30,-30 h -176.2 c -16.57,0 -30,13.432 -30,30 v 9.827 c 0,8.284 -6.71,15 -15,15 h -165.27 c -16.57,0 -30,13.432 -30,30 z"
+   style="display:none;fill:#101d34;fill-opacity:1;stroke:#233d6e;stroke-width:15;stroke-dasharray:none;stroke-opacity:1"
+   id="path53"
+   inkscape:label="Base-LC"
+   sodipodi:nodetypes="ssscsscscccccssscsssssscsscssssssssss" /><path
+   style="clip-rule:evenodd;fill:#101d34;fill-rule:evenodd;stroke:#254074;stroke-width:15.4094;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-opacity:1;paint-order:normal"
+   d="m 1998.528,970.69683 -366.609,54.24317 -177.7739,75.9053 a 41.42979,41.42979 21.578799 0 1 -54.1982,-21.4354 l -94.8923,-215.955 a 96.296075,96.296075 78.13947 0 1 -8.1356,-38.7384 V 153.82964 c 0,-13.74617 11.1435,-24.86681 24.8896,-24.84371 140.7855,0.23653 217.908,-0.0405 373.5143,-0.0459 2.5384,-9e-5 4.5961,-2.05798 4.5961,-4.59654 v -2.74968 a 21.547976,21.547976 135.14043 0 1 21.6536,-21.54771 l 181.3464,0.88895 a 1.034116,1.034116 136.24173 0 0 1.0384,-0.994361 l 0.2073,-5.38867 a 20.306592,20.306592 136.227 0 1 20.3807,-19.525951 l 181.3389,0.795695 a 26.204187,26.204187 42.895414 0 1 27.0347,25.118187 h 187.7478 a 21.252227,21.252227 45 0 1 21.2522,21.25223 v 10.74777 a 1,1 45 0 0 1,1 h 178.3869 a 37.574343,37.574343 45.029569 0 1 37.5743,37.61313 l -0.5936,575.08578 a 49.587026,49.587026 135.06483 0 1 -49.648,49.53581 l -163.0601,-0.20068 a 27.693587,27.693587 45.035257 0 1 -27.6595,-27.69356 15.25323,15.25323 22.745989 0 0 -19.8937,-8.34048 h -168.9429 a 32.765413,32.765413 145.92456 0 0 -30.4118,20.57132 l -65.1991,162.605 a 44.696145,44.696145 141.71637 0 1 -34.9435,27.58052 z"
+   id="path7"
+   sodipodi:nodetypes="ccccccccccccccccccc"
+   inkscape:path-effect="#path-effect7"
+   inkscape:original-d="m 2023.919,966.93999 -392,58.00001 -215.4791,92.0045 -119.5209,-272.00451 v -716 c 158.5386,0.31807 235.2852,0 403,0 v -29 l 204,1 1,-26 227.9,1 0.1,25 h 209 v 33 h 217 l -0.6836,662.29576 -240.3164,-0.29576 v -36 h -211 z" />
+        <path
+   style="clip-rule:evenodd;display:inline;fill:#233d6e;fill-opacity:1;fill-rule:evenodd;stroke:#233d6e;stroke-width:10;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-dasharray:none;stroke-opacity:1"
+   d="m 1491.1331,418.38383 -4.1653,558.81351 a 14.643367,14.643367 56.09777 0 0 9.2124,13.70829 l 164.5324,65.70327 a 6.7546401,6.7546401 145.80609 0 0 9.2596,-6.2914 L 1668.25,418.97933 a 10.061093,10.061093 45.018187 0 0 -10.0272,-10.03359 l -157.0153,-0.528 a 10.040992,10.040992 135.30986 0 0 -10.0744,9.96609 z"
+   id="path5"
+   sodipodi:nodetypes="ccccc"
+   inkscape:label="Cover-LC"
+   transform="matrix(-0.90305374,0,0,1.000745,2829.884,-255.2989)"
+   inkscape:path-effect="#path-effect2"
+   inkscape:original-d="m 1491.2076,408.38411 -4.3143,578.81295 183.1062,73.12044 -1.7768,-651.33813 z" /></g>
+        <g
+   id="R3"
+   transform="translate(800.684,-26.1821)"
+   inkscape:label="R3-L">
+            <g
+   id="C52"
+   serif:id="C5"
+   inkscape:label="C5-LR3"
+   transform="translate(24)">
+                <g
+   id="R3-C51"
+   serif:id="R3 C5"
+   transform="translate(0.0454817,401.618)"
+   inkscape:label="Key-LR3C5">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#fbfaf7;fill-opacity:1;stroke:#ded5bd;stroke-width:4px;stroke-opacity:1"
+   id="path54" />
+                </g>
+                <g
+   id="Text18"
+   serif:id="Text"
+   transform="matrix(-1,0,0,1,1308.46,342.696)"
+   inkscape:label="Text-LR3C5">
+                    <g
+   id="_116"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5318.2112,-87.2548)"
+   inkscape:label="1-LR3C5T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:27.428px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text54"
+   inkscape:label="\">\</text>
+                    </g>
+                    <g
+   id="_019"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2344.9976,277.55102)"
+   inkscape:label="0-LR3C5T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text55"
+   inkscape:label="V">V</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C43"
+   serif:id="C4"
+   inkscape:label="C4-LR3"
+   transform="translate(16,14.00009)">
+                <g
+   id="R3-C41"
+   serif:id="R3 C4"
+   transform="translate(-200.093,357.854)"
+   inkscape:label="Key-LR3C4">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#fbfaf7;fill-opacity:1;stroke:#ded5bd;stroke-width:4px;stroke-opacity:1"
+   id="path55" />
+                </g>
+                <g
+   id="Text19"
+   serif:id="Text"
+   transform="matrix(-1,0,0,1,1139.63,302.27)"
+   inkscape:label="Text-LR3C4">
+                    <g
+   id="_217"
+   serif:id="2"
+   transform="translate(9.3789183,-11.886988)"
+   inkscape:label="2-LR3C4T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:39.182px;font-family:Menlo-Regular, Menlo, monospace;clip-rule:evenodd;fill:#26a466;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5"
+   id="text56"
+   inkscape:label="RArrow2"
+   transform="matrix(-2.14333,-0.00357741,-0.00428001,2.56428,4543.56,-76.7172)">▸</text><text
+   x="1764.86"
+   y="292.207"
+   style="font-size:39.182px;font-family:Menlo-Regular, Menlo, monospace;clip-rule:evenodd;fill:#26ab89;fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5"
+   id="text57"
+   inkscape:label="RArrow1"
+   transform="matrix(-2.14333,-0.00357741,-0.00428001,2.56428,4510.97,-76.7172)">▸</text>
+                    </g>
+                    <g
+   id="_117"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5346.3155,-92.466902)"
+   inkscape:label="1-LR3C4T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:27.428px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text58"
+   inkscape:label="/">/</text>
+                    </g>
+                    <g
+   id="_020"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2379.0629,273.25087)"
+   inkscape:label="0-LR3C4T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text59"
+   inkscape:label="C">C</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C33"
+   serif:id="C3"
+   inkscape:label="C3-LR3"
+   transform="translate(8,43.80009)">
+                <g
+   id="R3-C31"
+   serif:id="R3 C3"
+   transform="translate(-400.187,302.215)"
+   inkscape:label="Key-LR3C3">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#fbfaf7;fill-opacity:1;stroke:#ded5bd;stroke-width:4px;stroke-opacity:1"
+   id="path59" />
+                </g>
+                <g
+   id="Text20"
+   serif:id="Text"
+   transform="matrix(-1,0,0,1,929.732,246.714)"
+   inkscape:label="Text-LR3C3">
+                    <g
+   id="_220"
+   serif:id="2"
+   transform="matrix(-1,0,0,1,1436.23,0)"
+   inkscape:label="2-LR3C3T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:39.182px;font-family:Menlo-Regular, Menlo, monospace;clip-rule:evenodd;fill:#26ab89;fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5"
+   id="text60"
+   inkscape:label="LArrow2"
+   transform="matrix(-2.14333,-0.00357741,-0.00428001,2.56428,4543.56,-76.7172)">▸</text><text
+   x="1764.86"
+   y="292.207"
+   style="font-size:39.182px;font-family:Menlo-Regular, Menlo, monospace;clip-rule:evenodd;fill:#26ab89;fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5"
+   id="text61"
+   inkscape:label="LArrow1"
+   transform="matrix(-2.14333,-0.00357741,-0.00428001,2.56428,4510.97,-76.7172)">▸</text>
+                    </g>
+                    <g
+   id="_118"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5345.194,-59.87205)"
+   inkscape:label="1-LR3C3T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text62"
+   inkscape:label="*">*</text>
+                    </g>
+                    <g
+   id="_021"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2373.8507,272.24018)"
+   inkscape:label="0-LR3C3T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text63"
+   inkscape:label="M">M</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C23"
+   serif:id="C2"
+   inkscape:label="C2-LR3"
+   transform="translate(-0.04507617,13.90009)">
+                <g
+   id="R3-C21"
+   serif:id="R3 C2"
+   transform="translate(-600.303,357.854)"
+   inkscape:label="Key-LR3C2">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#fbfaf7;fill-opacity:1;stroke:#ded5bd;stroke-width:4px;stroke-opacity:1"
+   id="path63" />
+                </g>
+                <g
+   id="Text21"
+   serif:id="Text"
+   transform="matrix(-1,0,0,1,722.296,301.29)"
+   inkscape:label="Text-LR3C2">
+                    <g
+   id="_31"
+   serif:id="3"
+   transform="translate(-6.02682,-249.529)"
+   inkscape:label="2-LR3C2T">
+                        
+                        
+                        
+                    <path
+   d="m 382.354,917.973 v 11.538 c 0,0.796 -0.519,1.442 -1.158,1.442 h -28.762 c -0.639,0 -1.157,-0.646 -1.157,-1.442 v -11.538 c 0,-0.796 0.518,-1.442 1.157,-1.442 h 28.762 c 0.639,0 1.158,0.646 1.158,1.442 z"
+   style="clip-rule:evenodd;fill:none;fill-rule:evenodd;stroke:#26ab89;stroke-width:8.25px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-opacity:1"
+   id="path4"
+   transform="matrix(0,1.0152888,0.73657066,0,14.68482,514.93138)" /><path
+   d="m 382.354,917.973 v 11.538 c 0,0.796 -0.519,1.442 -1.158,1.442 h -28.762 c -0.639,0 -1.157,-0.646 -1.157,-1.442 v -11.538 c 0,-0.796 0.518,-1.442 1.157,-1.442 h 28.762 c 0.639,0 1.158,0.646 1.158,1.442 z"
+   style="clip-rule:evenodd;fill:none;fill-rule:evenodd;stroke:#26ab89;stroke-width:8.25px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-opacity:1"
+   id="path64"
+   transform="matrix(-0.936197,0,0,0.751496,1073.4,181.657)" /><path
+   d="m 382.354,917.973 v 11.538 c 0,0.796 -0.625,1.442 -1.396,1.442 h -28.286 c -0.77,0 -1.395,-0.646 -1.395,-1.442 v -11.538 c 0,-0.796 0.625,-1.442 1.395,-1.442 h 28.286 c 0.771,0 1.396,0.646 1.396,1.442 z"
+   style="clip-rule:evenodd;fill:none;fill-rule:evenodd;stroke:#26ab89;stroke-width:9.15px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-opacity:1"
+   id="path66"
+   transform="matrix(-0.777214,0,0,0.752142,1008.46,203.844)" /></g>
+                    <g
+   id="_119"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5343.2894,-89.950363)"
+   inkscape:label="1-LR3C2T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:23.509px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text67"
+   inkscape:label="%">%</text>
+                    </g>
+                    <g
+   id="_022"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2354.7875,272.147)"
+   inkscape:label="0-LR3C2T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text68"
+   inkscape:label="X">X</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C13"
+   serif:id="C1"
+   inkscape:label="C1-LR3"
+   transform="translate(-8,-18)">
+                <g
+   id="R3-C11"
+   serif:id="R3 C1"
+   transform="translate(-801.022,423.354)"
+   inkscape:label="Key-LR3C1">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#fbfaf7;fill-opacity:1;stroke:#ded5bd;stroke-width:4px;stroke-opacity:1"
+   id="path68" />
+                </g>
+                <g
+   id="Text22"
+   serif:id="Text"
+   transform="matrix(-1,0,0,1,531.595,366.423)"
+   inkscape:label="Text-LR3C1">
+                    <g
+   id="_120"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5346.934,-86.677821)"
+   inkscape:label="1-LR3C1T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:25.468px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text69"
+   inkscape:label="&amp;">&amp;</text>
+                    </g>
+                    <g
+   id="_023"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2376.3534,272.73)"
+   inkscape:label="0-LR3C1T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text70"
+   inkscape:label="Q">Q</text>
+                    </g>
+                </g>
+            </g>
+        </g>
+        <g
+   id="R2"
+   transform="translate(600.545,-73.9466)"
+   inkscape:label="R2-L">
+            <g
+   id="C53"
+   serif:id="C5"
+   inkscape:label="C5-LR2"
+   transform="translate(24,-4.80041)">
+                <g
+   id="R2-C51"
+   serif:id="R2 C5"
+   transform="translate(200.184,245.392)"
+   inkscape:label="Key-LR2C5">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#90e6d0;fill-opacity:1;stroke:#2ecba3;stroke-width:4px;stroke-opacity:1"
+   id="path70" />
+                </g>
+                <g
+   id="Text23"
+   serif:id="Text"
+   transform="matrix(-1,0,0,1,1535.31,186.791)"
+   inkscape:label="Text-LR2C5">
+                    <g
+   id="_223"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5295.21,-94.8852)"
+   inkscape:label="2-LR2C5T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:19.591px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#26ab89;fill-opacity:1"
+   id="text71"
+   inkscape:label="End">END</text>
+                    </g>
+                    <g
+   id="_121"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5342.5002,-84.10856)"
+   inkscape:label="1-LR2C5T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text72"
+   inkscape:label="!">!</text>
+                    </g>
+                    <g
+   id="_024"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2376.3966,274.94503)"
+   inkscape:label="0-LR2C5T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text73"
+   inkscape:label="G">G</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C44"
+   serif:id="C4"
+   inkscape:label="C4-LR2"
+   transform="translate(16,9.19959)">
+                <g
+   id="R2-C41"
+   serif:id="R2 C4"
+   transform="translate(0.0445797,201.628)"
+   inkscape:label="Key-LR2C4">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#90e6d0;fill-opacity:1;stroke:#2ecba3;stroke-width:4px;stroke-opacity:1"
+   id="path73" />
+                </g>
+                <g
+   id="Text24"
+   serif:id="Text"
+   transform="matrix(-1,0,0,1,1332.39,149.625)"
+   inkscape:label="Text-LR2C4">
+                    <g
+   id="_224"
+   serif:id="2"
+   transform="matrix(2.55217,0,0,2.55217,-3814.2041,-88.1557)"
+   inkscape:label="2-LR2C4T">
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:39.182px;font-family:Menlo-Regular, Menlo, monospace;fill:#26ab89;fill-opacity:1"
+   id="text74"
+   inkscape:label="Right">←</text>
+                    </g>
+                    <g
+   id="_122"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5352.413,-87.266674)"
+   inkscape:label="1-LR2C4T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text75"
+   inkscape:label="=">=</text>
+                    </g>
+                    <g
+   id="_025"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2368.3426,275.36128)"
+   inkscape:label="0-LR2C4T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text76"
+   inkscape:label="S">S</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C34"
+   serif:id="C3"
+   inkscape:label="C3-LR2"
+   transform="translate(8,39.09959)">
+                <g
+   id="R2-C31"
+   serif:id="R2 C3"
+   transform="translate(-200.049,145.989)"
+   inkscape:label="Key-LR2C3">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#90e6d0;fill-opacity:1;stroke:#2ecba3;stroke-width:4px;stroke-opacity:1"
+   id="path76" />
+                </g>
+                <g
+   id="Text25"
+   serif:id="Text"
+   transform="matrix(-1,0,0,1,1133.28,88.3043)"
+   inkscape:label="Text-LR2C3">
+                    <g
+   id="_225"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5244.4633,-84.3009)"
+   inkscape:label="2-LR2C3T">
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:39.182px;font-family:Menlo-Regular, Menlo, monospace;fill:#26ab89;fill-opacity:1"
+   id="text77"
+   inkscape:label="Up">↑</text>
+                    </g>
+                    <g
+   id="_123"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5354.4038,-82.899183)"
+   inkscape:label="1-LR2C3T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text78"
+   inkscape:label="+">+</text>
+                    </g>
+                    <g
+   id="_026"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2366.8603,276.191)"
+   inkscape:label="0-LR2C3T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text79"
+   inkscape:label="T">T</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C24"
+   serif:id="C2"
+   inkscape:label="C2-LR2"
+   transform="translate(-0.045,9.09959)">
+                <g
+   id="R2-C21"
+   serif:id="R2 C2"
+   transform="translate(-400.165,201.628)"
+   inkscape:label="Key-LR2C2">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#90e6d0;fill-opacity:1;stroke:#2ecba3;stroke-width:4px;stroke-opacity:1"
+   id="path79" />
+                </g>
+                <g
+   id="Text26"
+   serif:id="Text"
+   transform="matrix(-1,0,0,1,936.255,146.078)"
+   inkscape:label="Text-LR2C2">
+                    <g
+   id="_226"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5244.2934,-84.658515)"
+   inkscape:label="2-LR2C2T">
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:35.264px;font-family:Menlo-Regular, Menlo, monospace;fill:#26ab89;fill-opacity:1"
+   id="text80"
+   inkscape:label="Down">↓</text>
+                    </g>
+                    <g
+   id="_124"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5346.519,-85.449528)"
+   inkscape:label="1-LR2C2T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:35.264px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text81"
+   inkscape:label="-">-</text>
+                    </g>
+                    <g
+   id="_027"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2377.2739,277.33268)"
+   inkscape:label="0-LR2C2T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text82"
+   inkscape:label="R">R</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C14"
+   serif:id="C1"
+   inkscape:label="C1-LR2"
+   transform="translate(-8,-22)">
+                <g
+   id="R2-C11"
+   serif:id="R2 C1"
+   transform="translate(-600.884,267.128)"
+   inkscape:label="Key-LR2C1">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#90e6d0;fill-opacity:1;stroke:#2ecba3;stroke-width:4px;stroke-opacity:1"
+   id="path82" />
+                </g>
+                <g
+   id="Text27"
+   serif:id="Text"
+   transform="matrix(-1,0,0,1,730.08,211.284)"
+   inkscape:label="Text-LR2C1">
+                    <g
+   id="_227"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5251.6388,-82.868851)"
+   inkscape:label="2-LR2C1T">
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:39.182px;font-family:Menlo-Regular, Menlo, monospace;fill:#26ab89;fill-opacity:1"
+   id="text83"
+   inkscape:label="Left">←</text>
+                    </g>
+                    <g
+   id="_125"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5341.9772,-103.05915)"
+   inkscape:label="1-LR2C1T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:35.264px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text84"
+   inkscape:label="_">_</text>
+                    </g>
+                    <g
+   id="_028"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2374.83,271.72642)"
+   inkscape:label="0-LR2C1T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text85"
+   inkscape:label="N">N</text>
+                    </g>
+                </g>
+            </g>
+        </g>
+        <g
+   id="R11"
+   serif:id="R1"
+   transform="translate(400.452,-133.585)"
+   inkscape:label="R1-L">
+            <g
+   id="C54"
+   serif:id="C5"
+   inkscape:label="C5-LR1"
+   transform="translate(24,-8)">
+                <g
+   id="R1-C51"
+   serif:id="R1 C5"
+   transform="translate(400.232,99.4029)"
+   inkscape:label="Key-LR1C5">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#83d2ef;fill-opacity:1;stroke:#1896c4;stroke-width:4px;stroke-opacity:1"
+   id="path85" />
+                </g>
+                <g
+   id="Text28"
+   serif:id="Text"
+   transform="matrix(-1,0,0,1,1738.9,49.9684)"
+   inkscape:label="Text-LR1C5">
+                    <g
+   id="_126"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5350.5,-86.772702)"
+   inkscape:label="1-LR1C5T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text86"
+   inkscape:label="~">~</text>
+                    </g>
+                    <g
+   id="_029"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2366.5597,272.237)"
+   inkscape:label="0-LR1C5T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text87"
+   inkscape:label="J">J</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C45"
+   serif:id="C4"
+   inkscape:label="C4-LR1"
+   transform="translate(16,6)">
+                <g
+   id="R1-C41"
+   serif:id="R1 C4"
+   transform="translate(200.093,55.6384)"
+   inkscape:label="Key-LR1C4">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#83d2ef;fill-opacity:1;stroke:#1896c4;stroke-width:4px;stroke-opacity:1"
+   id="path87" />
+                </g>
+                <g
+   id="Text29"
+   serif:id="Text"
+   transform="matrix(-1,0,0,1,1536.4,-1.35865)"
+   inkscape:label="Text-LR1C4">
+                    <g
+   id="_228"
+   serif:id="2"
+   transform="translate(-2.53537,2.49799)"
+   inkscape:label="2-LR1C4T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:23.509px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;clip-rule:evenodd;fill:#26ab89;fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5"
+   id="text88"
+   inkscape:label="BT-"
+   transform="matrix(-2.55217,0,0,2.55217,5217.96,-84.7367)">-</text><path
+   d="m 163.171,337.5 0.034,-23.026 c 10e-4,-0.283 0.167,-0.539 0.424,-0.656 0.258,-0.117 0.56,-0.072 0.773,0.114 l 17.326,15.15 c 0.152,0.132 0.241,0.321 0.247,0.522 0.005,0.201 -0.073,0.395 -0.217,0.536 l -12.948,12.692 12.939,12.234 c 0.148,0.14 0.23,0.335 0.226,0.539 -0.004,0.203 -0.094,0.395 -0.247,0.529 l -17.411,15.222 c -0.214,0.187 -0.516,0.231 -0.774,0.114 -0.258,-0.118 -0.423,-0.375 -0.423,-0.658 l 0.034,-22.437 -11.422,11.195 c -0.285,0.279 -0.741,0.274 -1.02,-0.01 -0.279,-0.285 -0.275,-0.742 0.01,-1.021 l 12.435,-12.188 0.011,-6.868 -12.437,-11.759 c -0.289,-0.274 -0.302,-0.731 -0.028,-1.02 0.273,-0.29 0.73,-0.303 1.02,-0.029 z m 1.432,7.434 2.126,-2.084 -2.12,-2.004 z m 3.175,-1.091 -3.179,3.115 -0.033,22.263 15.615,-13.651 z m -3.166,-4.981 3.148,2.977 12.431,-12.184 -15.545,-13.593 z"
+   style="clip-rule:evenodd;fill:none;fill-rule:evenodd;stroke:#26ab89;stroke-width:4px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-opacity:1"
+   id="path88"
+   inkscape:label="BT"
+   transform="matrix(-1,0,0,1,903.603,288.259)" />
+                    </g>
+                    <g
+   id="_127"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5345.08,-97.497907)"
+   inkscape:label="1-LR1C4T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text89"
+   inkscape:label=";">;</text>
+                    </g>
+                    <g
+   id="_030"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2385.3901,274.89082)"
+   inkscape:label="0-LR1C4T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text90"
+   inkscape:label="W">W</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C35"
+   serif:id="C3"
+   inkscape:label="C3-LR1"
+   transform="translate(8,36)">
+                <path
+   id="R1-C31"
+   serif:id="R1 C3"
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#83d2ef;fill-opacity:1;stroke:#1896c4;stroke-width:4px;stroke-opacity:1"
+   inkscape:label="Key-LR1C3" />
+                <g
+   id="Text30"
+   serif:id="Text"
+   transform="matrix(-1,0,0,1,1333.42,-61.9539)"
+   inkscape:label="Text-LR1C3">
+                    <g
+   id="_229"
+   serif:id="2"
+   transform="translate(-2.44884,2.06655)"
+   inkscape:label="2-LR1C3T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:19.591px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;clip-rule:evenodd;fill:#26ab89;fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5"
+   id="text91"
+   inkscape:label="BT2"
+   transform="matrix(-2.55217,0,0,2.55217,5219.64,-78.8016)">2</text><path
+   d="m 163.171,337.5 0.034,-23.026 c 10e-4,-0.283 0.167,-0.539 0.424,-0.656 0.258,-0.117 0.56,-0.072 0.773,0.114 l 17.326,15.15 c 0.152,0.132 0.241,0.321 0.247,0.522 0.005,0.201 -0.073,0.395 -0.217,0.536 l -12.948,12.692 12.939,12.234 c 0.148,0.14 0.23,0.335 0.226,0.539 -0.004,0.203 -0.094,0.395 -0.247,0.529 l -17.411,15.222 c -0.214,0.187 -0.516,0.231 -0.774,0.114 -0.258,-0.118 -0.423,-0.375 -0.423,-0.658 l 0.034,-22.437 -11.422,11.195 c -0.285,0.279 -0.741,0.274 -1.02,-0.01 -0.279,-0.285 -0.275,-0.742 0.01,-1.021 l 12.435,-12.188 0.011,-6.868 -12.437,-11.759 c -0.289,-0.274 -0.302,-0.731 -0.028,-1.02 0.273,-0.29 0.73,-0.303 1.02,-0.029 z m 1.432,7.434 2.126,-2.084 -2.12,-2.004 z m 3.175,-1.091 -3.179,3.115 -0.033,22.263 15.615,-13.651 z m -3.166,-4.981 3.148,2.977 12.431,-12.184 -15.545,-13.593 z"
+   style="clip-rule:evenodd;fill:none;fill-rule:evenodd;stroke:#26ab89;stroke-width:4px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-opacity:1"
+   id="path91"
+   inkscape:label="BT"
+   transform="matrix(-1,0,0,1,903.603,288.259)" />
+                    </g>
+                    <g
+   id="_128"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5343.65,-92.08948)"
+   inkscape:label="1-LR1C3T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:31.346px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text92"
+   inkscape:label=":">:</text>
+                    </g>
+                    <g
+   id="_031"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2374.165,276.48322)"
+   inkscape:label="0-LR1C3T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text93"
+   inkscape:label="D">D</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C25"
+   serif:id="C2"
+   inkscape:label="C2-LR1"
+   transform="translate(-0.04507617,6)">
+                <g
+   id="R1-C21"
+   serif:id="R1 C2"
+   transform="translate(-200.116,55.6384)"
+   inkscape:label="Key-LR1C2">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#83d2ef;fill-opacity:1;stroke:#1896c4;stroke-width:4px;stroke-opacity:1"
+   id="path93" />
+                </g>
+                <g
+   id="Text31"
+   serif:id="Text"
+   transform="matrix(-1,0,0,1,1133.16,-2.94488)"
+   inkscape:label="Text-LR1C2">
+                    <g
+   id="_230"
+   serif:id="2"
+   transform="translate(-2.45546,-0.114308)"
+   inkscape:label="2-LR1C2">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:19.591px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;clip-rule:evenodd;fill:#26ab89;fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5"
+   id="text94"
+   inkscape:label="BT1"
+   transform="matrix(-2.55217,0,0,2.55217,5219.64,-78.801602)">1</text><path
+   d="m 163.171,337.5 0.034,-23.026 c 10e-4,-0.283 0.167,-0.539 0.424,-0.656 0.258,-0.117 0.56,-0.072 0.773,0.114 l 17.326,15.15 c 0.152,0.132 0.241,0.321 0.247,0.522 0.005,0.201 -0.073,0.395 -0.217,0.536 l -12.948,12.692 12.939,12.234 c 0.148,0.14 0.23,0.335 0.226,0.539 -0.004,0.203 -0.094,0.395 -0.247,0.529 l -17.411,15.222 c -0.214,0.187 -0.516,0.231 -0.774,0.114 -0.258,-0.118 -0.423,-0.375 -0.423,-0.658 l 0.034,-22.437 -11.422,11.195 c -0.285,0.279 -0.741,0.274 -1.02,-0.01 -0.279,-0.285 -0.275,-0.742 0.01,-1.021 l 12.435,-12.188 0.011,-6.868 -12.437,-11.759 c -0.289,-0.274 -0.302,-0.731 -0.028,-1.02 0.273,-0.29 0.73,-0.303 1.02,-0.029 z m 1.432,7.434 2.126,-2.084 -2.12,-2.004 z m 3.175,-1.091 -3.179,3.115 -0.033,22.263 15.615,-13.651 z m -3.166,-4.981 3.148,2.977 12.431,-12.184 -15.545,-13.593 z"
+   style="clip-rule:evenodd;fill:none;fill-rule:evenodd;stroke:#26ab89;stroke-width:4px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-opacity:1"
+   id="path94"
+   inkscape:label="BT"
+   transform="matrix(-1,0,0,1,903.603,288.259)" />
+                    </g>
+                    <g
+   id="_129"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5344.5014,-92.927359)"
+   inkscape:label="1-LR1C2">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:27.428px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text95"
+   inkscape:label="$">$</text>
+                    </g>
+                    <g
+   id="_032"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2368.614,275.49152)"
+   inkscape:label="0-LR1C2">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text96"
+   inkscape:label="L">L</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="C15"
+   serif:id="C1"
+   inkscape:label="C1-LR1"
+   transform="translate(-8,-24)">
+                <g
+   id="R1-C11"
+   serif:id="R1 C1"
+   transform="translate(-400.835,121.139)"
+   inkscape:label="Key-LR1C1">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#83d2ef;fill-opacity:1;stroke:#1896c4;stroke-width:4px;stroke-opacity:1"
+   id="path96" />
+                </g>
+                <g
+   id="Text32"
+   serif:id="Text"
+   transform="matrix(-1,0,0,1,932.487,67.2956)"
+   inkscape:label="Text-LR1C1">
+                    <g
+   id="_231"
+   serif:id="2"
+   inkscape:label="2-LR1C1">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:19.591px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;clip-rule:evenodd;fill:#26ab89;fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5"
+   id="text97"
+   inkscape:label="BT0"
+   transform="matrix(-2.55217,0,0,2.55217,5219.64,-78.8016)">0</text><path
+   d="m 163.171,337.5 0.034,-23.026 c 10e-4,-0.283 0.167,-0.539 0.424,-0.656 0.258,-0.117 0.56,-0.072 0.773,0.114 l 17.326,15.15 c 0.152,0.132 0.241,0.321 0.247,0.522 0.005,0.201 -0.073,0.395 -0.217,0.536 l -12.948,12.692 12.939,12.234 c 0.148,0.14 0.23,0.335 0.226,0.539 -0.004,0.203 -0.094,0.395 -0.247,0.529 l -17.411,15.222 c -0.214,0.187 -0.516,0.231 -0.774,0.114 -0.258,-0.118 -0.423,-0.375 -0.423,-0.658 l 0.034,-22.437 -11.422,11.195 c -0.285,0.279 -0.741,0.274 -1.02,-0.01 -0.279,-0.285 -0.275,-0.742 0.01,-1.021 l 12.435,-12.188 0.011,-6.868 -12.437,-11.759 c -0.289,-0.274 -0.302,-0.731 -0.028,-1.02 0.273,-0.29 0.73,-0.303 1.02,-0.029 z m 1.432,7.434 2.126,-2.084 -2.12,-2.004 z m 3.175,-1.091 -3.179,3.115 -0.033,22.263 15.615,-13.651 z m -3.166,-4.981 3.148,2.977 12.431,-12.184 -15.545,-13.593 z"
+   style="clip-rule:evenodd;fill:none;fill-rule:evenodd;stroke:#26ab89;stroke-width:4px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-opacity:1"
+   id="path97"
+   inkscape:label="BT"
+   transform="matrix(-1,0,0,1,903.603,288.259)" />
+                    </g>
+                    <g
+   id="_130"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5351.82,-99.34681)"
+   inkscape:label="1-LR1C1">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:23.509px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text98"
+   inkscape:label="@">@</text>
+                    </g>
+                    <g
+   id="_033"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2376.6313,273.18242)"
+   inkscape:label="0-LR1C1">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:100px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text99"
+   inkscape:label="B">B</text>
+                    </g>
+                </g>
+            </g>
+        </g>
+        <g
+   id="Thumb1"
+   serif:id="Thumb"
+   inkscape:label="Thumb-L"
+   transform="translate(12)">
+            <g
+   id="_32"
+   serif:id="3"
+   inkscape:label="3-LT"
+   transform="translate(20,16)">
+                <g
+   id="Thumb-31"
+   serif:id="Thumb 3"
+   transform="translate(479.983,543.81)"
+   inkscape:label="Key-LT3">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#fbfaf7;fill-opacity:1;stroke:#e5decb;stroke-width:4px;stroke-opacity:1"
+   id="path99" />
+                </g>
+                <g
+   id="Text33"
+   serif:id="Text"
+   transform="matrix(-1,0,0,1,1822.85,496.906)"
+   inkscape:label="Text-LT3">
+                    <g
+   id="_232"
+   serif:id="2"
+   transform="rotate(0.84023874,1236.8323,449.38261)"
+   inkscape:label="2-LT3T">
+                        
+                        <path
+   d="m 807.995,932.852 -8.093,-3.555 -4.888,12.948 7.777,3.151 9.509,19.435 15.553,-40.628 z"
+   style="clip-rule:evenodd;fill:#25a366;fill-rule:evenodd;stroke:#26ab89;stroke-width:4px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-opacity:1"
+   id="path100"
+   transform="matrix(-0.93473632,-0.35534211,-0.35534211,0.93473632,1878.2303,52.943713)"
+   inkscape:label="Sound-Down-2" /><path
+   d="m 824.806,954.057 c 6.643,4.154 16.44,-10.876 5.37,-15.638"
+   style="clip-rule:evenodd;fill:none;fill-rule:evenodd;stroke:#26ab89;stroke-width:4px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-opacity:1"
+   id="path101"
+   transform="matrix(-0.93473632,-0.35534211,-0.35534211,0.93473632,1878.2303,52.943713)"
+   inkscape:label="Sound-Down-1" />
+                    </g>
+                    <g
+   id="_131"
+   serif:id="1"
+   transform="matrix(-2.55217,0,0,2.55217,5342.9641,-143.445)"
+   inkscape:label="1-LT3T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:23.509px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text102"
+   inkscape:label="Esc">ESC</text>
+                    </g>
+                    <g
+   id="_034"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2435.5243,242.32903)"
+   inkscape:label="0-LT3T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:60px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text103"
+   inkscape:label="Shift">SHIFT</text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="_233"
+   serif:id="2"
+   inkscape:label="2-LT"
+   transform="rotate(-9.9604553,1282.5458,1048.7213)">
+                <g
+   id="Thumb-21"
+   serif:id="Thumb 2"
+   transform="rotate(20.974347,-676.37954,2737.9668)"
+   inkscape:label="Key-LT2">
+                    <path
+   d="m 667.174,455.502 v 140.78 c 0,16.565 -13.449,30.014 -30.014,30.014 H 497.095 c -16.565,0 -30.014,-13.449 -30.014,-30.014 v -140.78 c 0,-16.566 13.449,-30.014 30.014,-30.014 H 637.16 c 16.565,0 30.014,13.448 30.014,30.014 z"
+   style="fill:#90e6d0;fill-opacity:1;stroke:#2ecba3;stroke-width:4px;stroke-opacity:1"
+   id="path103" />
+                </g>
+                <g
+   id="Text34"
+   serif:id="Text"
+   transform="matrix(-0.934736,-0.355342,-0.355342,0.934736,2203.8,851.895)"
+   inkscape:label="Text-LT2">
+                    <g
+   id="_234"
+   serif:id="2"
+   transform="translate(-3.18086,-5.46032)"
+   inkscape:label="2-LT2">
+                        
+                        
+                        
+                        <path
+   d="m 807.995,932.852 -8.093,-3.555 -4.888,12.948 7.777,3.151 9.509,19.435 15.553,-40.628 z"
+   style="clip-rule:evenodd;fill:#25a366;fill-rule:evenodd;stroke:#26ab89;stroke-width:4px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-opacity:1"
+   id="path104"
+   transform="matrix(-0.93473663,-0.35534224,-0.35534224,0.93473663,1878.23,52.9441)"
+   inkscape:label="Sound-Up-4" /><path
+   d="m 823.603,951.941 c 5.383,4.036 12.612,-6.772 4.467,-11.601"
+   style="clip-rule:evenodd;fill:none;fill-rule:evenodd;stroke:#26ab89;stroke-width:4px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-opacity:1"
+   id="path105"
+   transform="matrix(-0.93473663,-0.35534224,-0.35534224,0.93473663,1878.23,52.9441)"
+   inkscape:label="Sound-Up-3" /><path
+   d="m 825.718,961.111 c 6.586,-1.892 17.354,-7.048 11.58,-21.787 -0.441,-1.127 -1.369,-2.112 -2.205,-3.249"
+   style="clip-rule:evenodd;fill:none;fill-rule:evenodd;stroke:#26ab89;stroke-width:4px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-opacity:1"
+   id="path106"
+   transform="matrix(-0.93473663,-0.35534224,-0.35534224,0.93473663,1878.23,52.9441)"
+   inkscape:label="Sound-Up-2" /><path
+   d="m 819.887,965.564 c 9.864,-1.45 29.398,-15.077 13.705,-35.92"
+   style="clip-rule:evenodd;fill:none;fill-rule:evenodd;stroke:#26ab89;stroke-width:4px;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;stroke-opacity:1"
+   id="path107"
+   transform="matrix(-0.93473663,-0.35534224,-0.35534224,0.93473663,1869.43,52.5863)"
+   inkscape:label="Sound-Up-1" />
+                    </g>
+                    <g
+   id="_035"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2406.36,250.95)"
+   inkscape:label="0-LT2">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:65px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text108"
+   inkscape:label="Tab">T<tspan
+   x="1605.89 1652.64"
+   y="302.38599 302.38599"
+   id="tspan108"
+   style="fill:#1d325e;fill-opacity:1">AB</tspan></text>
+                    </g>
+                </g>
+            </g>
+            <g
+   id="_132"
+   serif:id="1"
+   inkscape:label="1-LT"
+   transform="rotate(-12.318231,1450.3526,1126.0462)">
+                <g
+   id="Thumb-11"
+   serif:id="Thumb 1"
+   transform="matrix(0.833539,-1.13157,0.805142,0.593083,615.079,1499.96)"
+   inkscape:label="Key-LT1">
+                    <path
+   d="m 667.174,455.609 v 140.566 c 0,16.624 -9.603,30.121 -21.432,30.121 H 488.513 c -11.829,0 -21.432,-13.497 -21.432,-30.121 V 455.609 c 0,-16.625 9.603,-30.121 21.432,-30.121 h 157.229 c 11.829,0 21.432,13.496 21.432,30.121 z"
+   style="fill:#83d2ef;fill-opacity:1;stroke:#1896c4;stroke-width:3.28px;stroke-opacity:1"
+   id="path108" />
+                </g>
+                <g
+   id="Text35"
+   serif:id="Text"
+   transform="matrix(-0.5978,0.801646,0.801646,0.5978,1509.25,205.27)"
+   inkscape:label="Text-LT1">
+                    
+                    <g
+   id="_236"
+   serif:id="2"
+   transform="matrix(-2.55217,0,0,2.55217,5340,-81.4791)"
+   inkscape:label="2-LT1T">
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:15.673px;font-family:Menlo-Regular, Menlo, monospace;clip-rule:evenodd;fill:#26ab89;fill-opacity:1;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5"
+   id="text109"
+   transform="translate(21.906859,-4.2751177)"
+   inkscape:label="Pause">▐▐</text><text
+   x="1764.86"
+   y="292.207"
+   style="font-size:39.182px;font-family:Menlo-Regular, Menlo, monospace;fill:#26ab89;fill-opacity:1"
+   id="text110"
+   inkscape:label="Play">▸</text>
+                    </g>
+                    <g
+   id="_133"
+   serif:id="1"
+   transform="matrix(-2.55216,-0.00641144,-0.00641144,2.55216,5339.27,-127.314)"
+   inkscape:label="1-LT1T">
+                        
+                        <text
+   x="1764.86"
+   y="292.207"
+   style="font-size:23.509px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#188eb9;fill-opacity:1"
+   id="text111"
+   inkscape:label="Alt">AL<tspan
+   x="1793.03"
+   y="292.207"
+   id="tspan110"
+   style="fill:#188eb9;fill-opacity:1">T</tspan></text>
+                    </g>
+                    <g
+   id="_036"
+   serif:id="0"
+   transform="matrix(-1,0,0,1,2452.52,248.062)"
+   inkscape:label="0-LT1T">
+                        
+                        <text
+   x="1569.36"
+   y="302.38599"
+   style="font-size:65px;font-family:ArialRoundedMTBold, 'Arial Rounded MT Bold', sans-serif;fill:#1d325e;fill-opacity:1"
+   id="text112"
+   inkscape:label="Space">SP<tspan
+   x="1650.36 1695.49 1743.6"
+   y="302.38599 302.38599 302.38599"
+   id="tspan111"
+   style="fill:#1d325e;fill-opacity:1">ACE</tspan></text>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

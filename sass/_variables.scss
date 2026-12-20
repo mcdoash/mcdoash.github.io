@@ -1,0 +1,112 @@
+$text-colour-light: #02537d;$text-colour-dark: #68c3f0;
+$text-accent-light: #0086b3;
+$text-mid-light: #007399;
+$text-mid-dark: #03afe8;
+$bg-light: #fff;
+$bg-dark: #092634;
+$main-blue-light: #99e6ff;
+$main-blue-dark: #065f8c;
+$main-green-light: #99ffe6;
+$main-green-dark: #0e3b30;
+$accent-blue-light: #e6f9ff;
+$accent-green-light: #e5fff9;
+$mid-blue-light: #ccf2ff;
+$mid-blue-dark: #0b79b0;
+$mid-green-light: #ccfff2;
+$mid-green-dark: #2d6759;
+
+$icon-size: 50px;
+
+@font-face {
+  font-family: Montserrat;
+  src: url(./fonts/Montserrat-Black.ttf);
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+    font-family: Exo;
+    src: url(./fonts/Exo-Regular.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+  font-family: SourceSerif4;
+  src: url(./fonts/SourceSerif4.ttf);
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: SourceSerif4;
+  src: url(./fonts/SourceSerif4-Italic.ttf);
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/*Animations*/
+@keyframes spin {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+@-webkit-keyframes spin {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+@keyframes fade {
+  from { opacity: 0.6; }
+  to   { opacity: 1; }
+}
+@-webkit-keyframes fade {
+  from { opacity: 0.6; }
+  to   { opacity: 1; }
+}
+@keyframes fadeIn {
+  0%   { opacity: 0; }
+  100% { opacity: 1; }
+}
+@-webkit-keyframes fadeIn {
+  0%   { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes fadeOut {
+  0%   { opacity: 1; }
+  100% { opacity: 0; }
+}
+@-webkit-keyframes fadeOut {
+  0%   { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes cycleColour {
+  0%  { color: #ccd9ff; }
+  25% { color: $mid-blue-light; }
+  50% { color: #ccffe6; }
+  75% { color: $mid-blue-light; }
+}
+@-webkit-keyframes cycleColour {
+  0%  { color: #ccd9ff; }
+  25% { color: $mid-blue-light; }
+  50% { color: #ccffe6; }
+  75% { color: $mid-blue-light; }
+}
+@keyframes twinkleDeep {
+  0%   { opacity: 1; }
+  50%  { opacity: 0.25; }
+  100% { opacity: 1; }
+}
+@-webkit-keyframes twinkleDeep {
+  0%   { opacity: 1; }
+  50%  { opacity: 0.25; }
+  100% { opacity: 1; }
+}
+@keyframes twinkleLight {
+  0%   { opacity: 1; }
+  50%  { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+@-webkit-keyframes twinkleLight {
+  0%   { opacity: 1; }
+  50%  { opacity: 0.5; }
+  100% { opacity: 1; }
+}
